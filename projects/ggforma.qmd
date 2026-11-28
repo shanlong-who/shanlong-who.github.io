@@ -1,0 +1,45 @@
+---
+title: "ggforma"
+description: "An R package for statistical charts, multilingual labels, rich text, and figure composition."
+lang: en
+site-section: projects
+active-projects: true
+chinese: false
+home-path: "/"
+projects-path: "/projects/"
+notes-path: "/notes/"
+about-path: "/about/"
+canonical-path: "/projects/ggforma.html"
+english-path: "/projects/ggforma.html"
+chinese-path: "/zh/projects/ggforma.html"
+translation-path: "/zh/projects/ggforma.html"
+---
+
+```{=html}
+<header class="case-header">
+  <div>
+    <p class="breadcrumb"><a href="/projects/">All projects</a></p>
+    <p class="eyebrow">Statistical visualisation</p>
+    <h1>ggforma</h1>
+    <p class="lead">Make statistical charts, write labels in different languages, and bring plots from several R graphics systems into one figure.</p>
+    <div class="button-row"><a class="button" href="https://shanlong-who.github.io/ggforma/">Visit the ggforma website</a><a class="text-link" href="https://shanlong-who.github.io/ggforma/gallery/index.html">Explore the chart gallery</a></div>
+  </div>
+  <a class="project-art" href="https://shanlong-who.github.io/ggforma/" aria-label="ggforma website"><img src="/assets/ggforma-logo.png" alt="ggforma logo" width="384" height="384"></a>
+</header>
+<div class="case-layout">
+  <article class="prose">
+    <h2>What the package offers</h2>
+    <ul>
+      <li><strong>Statistical charts.</strong> Create publication-ready radar, pie, donut, and mosaic charts in ggplot2. Mosaic plots show the relationships between categorical variables, with tile area representing the counts.</li>
+      <li><strong>Rich text and equations.</strong> Mix formatted text and mathematical expressions in titles, labels, captions, and annotations.</li>
+      <li><strong>Multilingual labels.</strong> Translate supported chart terms using a built-in dictionary that includes English, Chinese, French, Japanese, and Korean. Supply your own translations for project-specific wording.</li>
+      <li><strong>Plot composition.</strong> Align and combine plots from base R, lattice, and ggplot2 in a single figure.</li>
+    </ul>
+    <h2>Get started</h2>
+    <p>Browse the <a href="https://shanlong-who.github.io/ggforma/gallery/index.html">gallery</a> for chart examples with R code, or follow the <a href="https://shanlong-who.github.io/ggforma/technical.html#installation">installation instructions</a> to try the package.</p>
+  </article>
+  <aside class="case-meta" aria-label="Project details"><dl><dt>Format</dt><dd>R package</dd><dt>My role</dt><dd>Author and maintainer</dd><dt>Licence</dt><dd>MIT + licence file</dd><dt>Source</dt><dd><a href="https://github.com/shanlong-who/ggforma">ggforma · GitHub</a></dd></dl></aside>
+</div>
+<a class="back-link" href="/projects/">Back to all projects</a>
+<section class="contact-band"><div><h2>Have feedback on ggforma?</h2><p>I welcome examples, questions, and suggestions.</p></div><a href="mailto:dings@who.int">dings@who.int</a></section>
+```

@@ -39,8 +39,8 @@ Each page declares matching English and Chinese URLs in its YAML metadata. Keep 
 
 ## Content and attribution
 
-Profile details and contact information were supplied by Shanlong Ding. Project descriptions were checked against the public repositories on 3 November 2026.
+Profile details and contact information were supplied by Shanlong Ding. Project descriptions are based on the public project documentation.
 
-DSIR, exmort, cataScience, and MOMO artwork is reproduced from the corresponding project repositories. Those projects retain their own licences, authorship, and copyright notices. The portrait is supplied for this personal website; no permission to reuse it is granted by this repository.
+DSIR, exmort, cataScience, ggforma, and MOMO artwork is reproduced from the corresponding project repositories. Those projects retain their own licences, authorship, and copyright notices. The portrait is supplied for this personal website; no permission to reuse it is granted by this repository.
 
 This site uses no analytics, cookie banner, login, or browser storage.

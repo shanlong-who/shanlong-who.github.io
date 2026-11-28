@@ -1,6 +1,6 @@
 ---
 title: "DSIR"
-description: "Access WHO and UN data, work with country metadata, and create consistent charts and tables."
+description: "Retrieve and clean global health data, inspect its metadata, and turn indicators into charts and maps."
 lang: en
 site-section: projects
 active-projects: true
@@ -16,14 +16,17 @@ translation-path: "/zh/projects/dsir.html"
 ---
 
 ```{=html}
-<header class="case-header"><div><p class="breadcrumb"><a href="/projects/">← All projects</a></p><p class="eyebrow">R package</p><h1>DSIR</h1><p class="lead">Access WHO and UN data, work with country metadata, and create consistent charts and tables.</p><div class="button-row"><a class="button" href="https://shanlong-who.github.io/DSIR/">Read the guide <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/shanlong-who/DSIR">View source <span aria-hidden="true">↗</span></a></div></div><a class="project-art" href="https://shanlong-who.github.io/DSIR/" aria-label="DSIR"><span class="art-index" aria-hidden="true">01</span><img src="/assets/dsir-logo.png" alt="DSIR logo" width="160" height="180" loading="lazy"></a></header>
+<header class="case-header"><div><p class="breadcrumb"><a href="/projects/">← All projects</a></p><p class="eyebrow">R package</p><h1>DSIR</h1><p class="lead">Retrieve and clean global health data, inspect its metadata, and turn indicators into charts and maps.</p><div class="button-row"><a class="button" href="https://shanlong-who.github.io/DSIR/">Read the guide <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/shanlong-who/DSIR">View source <span aria-hidden="true">↗</span></a></div></div><a class="project-art" href="https://shanlong-who.github.io/DSIR/" aria-label="DSIR"><span class="art-index" aria-hidden="true">01</span><img src="/assets/dsir-logo.png" alt="DSIR logo" width="160" height="180" loading="lazy"></a></header>
 <div class="case-layout"><article class="prose"><h2>The question</h2><p>How can routine health-data work become easier to repeat, from retrieving observations to producing clear outputs?</p>
 <h2>What the package offers</h2><p>DSIR brings together data clients for WHO GHO, WHO GHE, and UN SDG sources, country metadata, and reusable plotting and table styles. Its documentation describes the source-specific functions and their arguments.</p>
+<h2>Recent updates</h2>
+<p>Supported download functions for sources including WHO GHO and UN SDG clean the results and return <code>dsir_data</code> S3 objects. Print an object to see basic metadata, use <code>summary()</code> to inspect the data and its source, and use <code>plot()</code> to create a ggplot2 chart directly.</p>
+<p><a href="https://shanlong-who.github.io/DSIR/reference/dsir_map.html"><code>dsir_map()</code></a> maps indicators directly from downloaded data. In testing, the WHO GIS boundary data had missing geometry for the Philippines and polygon intersections for China. For affected maps, <code>type = "point"</code> uses country points. Polygon maps are available with valid boundaries.</p>
 <h2>Who it is for</h2><p>Analysts who work in R with health indicators and need consistent data-access and reporting workflows.</p>
 <h2>A starting point</h2><p>Install the package from CRAN with <code>install.packages("DSIR")</code>, then open its help index:</p><pre><code>library(DSIR)
 help(package = "DSIR")</code></pre>
 <h2>Using the results</h2><p>Check the indicator definition, units, population, time coverage, and source before comparing observations. Use the project documentation to distinguish the CRAN release from GitHub development features.</p>
-<h2>My contribution</h2><p>I am the package author and maintainer. The repository contains the current package metadata, source code, documentation, and licence.</p></article><aside class="case-meta" aria-label="Project details"><dl><dt>Format</dt><dd>R package</dd><dt>My role</dt><dd>Author and maintainer</dd><dt>Licence & attribution</dt><dd>MIT + licence file</dd><dt>Source</dt><dd><a href="https://github.com/shanlong-who/DSIR">DSIR · GitHub</a><br>Description checked on 3 November 2026.</dd></dl></aside></div>
+<h2>My contribution</h2><p>I am the package author and maintainer. The repository contains the current package metadata, source code, documentation, and licence.</p></article><aside class="case-meta" aria-label="Project details"><dl><dt>Format</dt><dd>R package</dd><dt>My role</dt><dd>Author and maintainer</dd><dt>Licence & attribution</dt><dd>MIT + licence file</dd><dt>Source</dt><dd><a href="https://github.com/shanlong-who/DSIR">DSIR · GitHub</a><br>Description updated on 28 November 2026.</dd></dl></aside></div>
 <a class="back-link" href="/projects/">← Back to all projects</a>
 <section class="contact-band"><div><h2>Have a question about this work?</h2><p>Get in touch about use cases, methods, and data training.</p></div><a href="mailto:dings@who.int">dings@who.int <span aria-hidden="true">↗</span></a></section>
 ```

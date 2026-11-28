@@ -2,66 +2,74 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://shanlong-who.github.io/zh/projects/spar.html</loc>
-    <lastmod>2026-11-03T05:49:21.228Z</lastmod>
+    <lastmod>2026-11-03T05:49:21.000Z</lastmod>
   </url>
   <url>
-    <loc>https://shanlong-who.github.io/zh/projects/exmort.html</loc>
-    <lastmod>2026-11-03T05:49:21.226Z</lastmod>
-  </url>
-  <url>
-    <loc>https://shanlong-who.github.io/zh/projects/catascience.html</loc>
-    <lastmod>2026-11-03T05:49:21.223Z</lastmod>
-  </url>
-  <url>
-    <loc>https://shanlong-who.github.io/zh/index.html</loc>
-    <lastmod>2026-11-03T05:49:21.218Z</lastmod>
-  </url>
-  <url>
-    <loc>https://shanlong-who.github.io/projects/spar.html</loc>
-    <lastmod>2026-11-03T05:49:21.216Z</lastmod>
-  </url>
-  <url>
-    <loc>https://shanlong-who.github.io/projects/exmort.html</loc>
-    <lastmod>2026-11-03T05:49:21.212Z</lastmod>
-  </url>
-  <url>
-    <loc>https://shanlong-who.github.io/projects/catascience.html</loc>
-    <lastmod>2026-11-03T05:49:21.209Z</lastmod>
-  </url>
-  <url>
-    <loc>https://shanlong-who.github.io/index.html</loc>
-    <lastmod>2026-11-03T05:49:21.204Z</lastmod>
-  </url>
-  <url>
-    <loc>https://shanlong-who.github.io/about/index.html</loc>
-    <lastmod>2026-11-03T05:49:21.205Z</lastmod>
-  </url>
-  <url>
-    <loc>https://shanlong-who.github.io/notes/index.html</loc>
-    <lastmod>2026-11-03T05:49:21.208Z</lastmod>
-  </url>
-  <url>
-    <loc>https://shanlong-who.github.io/projects/dsir.html</loc>
-    <lastmod>2026-11-03T05:49:21.211Z</lastmod>
-  </url>
-  <url>
-    <loc>https://shanlong-who.github.io/projects/index.html</loc>
-    <lastmod>2026-11-03T05:49:21.213Z</lastmod>
-  </url>
-  <url>
-    <loc>https://shanlong-who.github.io/zh/about/index.html</loc>
-    <lastmod>2026-11-03T05:49:21.220Z</lastmod>
-  </url>
-  <url>
-    <loc>https://shanlong-who.github.io/zh/notes/index.html</loc>
-    <lastmod>2026-11-03T05:49:21.222Z</lastmod>
+    <loc>https://shanlong-who.github.io/zh/projects/ggforma.html</loc>
+    <lastmod>2026-11-28T14:17:05.091Z</lastmod>
   </url>
   <url>
     <loc>https://shanlong-who.github.io/zh/projects/dsir.html</loc>
-    <lastmod>2026-11-03T05:49:21.224Z</lastmod>
+    <lastmod>2026-11-28T14:17:05.088Z</lastmod>
+  </url>
+  <url>
+    <loc>https://shanlong-who.github.io/zh/notes/index.html</loc>
+    <lastmod>2026-11-28T14:17:05.086Z</lastmod>
+  </url>
+  <url>
+    <loc>https://shanlong-who.github.io/zh/about/index.html</loc>
+    <lastmod>2026-11-28T14:17:05.084Z</lastmod>
+  </url>
+  <url>
+    <loc>https://shanlong-who.github.io/projects/index.html</loc>
+    <lastmod>2026-11-28T14:17:05.083Z</lastmod>
+  </url>
+  <url>
+    <loc>https://shanlong-who.github.io/projects/exmort.html</loc>
+    <lastmod>2026-11-28T14:17:05.080Z</lastmod>
+  </url>
+  <url>
+    <loc>https://shanlong-who.github.io/projects/catascience.html</loc>
+    <lastmod>2026-11-28T14:17:05.077Z</lastmod>
+  </url>
+  <url>
+    <loc>https://shanlong-who.github.io/index.html</loc>
+    <lastmod>2026-11-28T14:17:05.077Z</lastmod>
+  </url>
+  <url>
+    <loc>https://shanlong-who.github.io/about/index.html</loc>
+    <lastmod>2026-11-03T05:49:21.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://shanlong-who.github.io/notes/index.html</loc>
+    <lastmod>2026-11-03T05:49:21.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://shanlong-who.github.io/projects/dsir.html</loc>
+    <lastmod>2026-11-28T14:17:05.078Z</lastmod>
+  </url>
+  <url>
+    <loc>https://shanlong-who.github.io/projects/ggforma.html</loc>
+    <lastmod>2026-11-28T14:17:05.090Z</lastmod>
+  </url>
+  <url>
+    <loc>https://shanlong-who.github.io/projects/spar.html</loc>
+    <lastmod>2026-11-03T05:49:21.000Z</lastmod>
+  </url>
+  <url>
+    <loc>https://shanlong-who.github.io/zh/index.html</loc>
+    <lastmod>2026-11-28T14:17:05.086Z</lastmod>
+  </url>
+  <url>
+    <loc>https://shanlong-who.github.io/zh/projects/catascience.html</loc>
+    <lastmod>2026-11-28T14:17:05.087Z</lastmod>
+  </url>
+  <url>
+    <loc>https://shanlong-who.github.io/zh/projects/exmort.html</loc>
+    <lastmod>2026-11-28T14:17:05.089Z</lastmod>
   </url>
   <url>
     <loc>https://shanlong-who.github.io/zh/projects/index.html</loc>
-    <lastmod>2026-11-03T05:49:21.227Z</lastmod>
+    <lastmod>2026-11-28T14:17:05.090Z</lastmod>
   </url>
 </urlset>

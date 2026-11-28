@@ -1,0 +1,45 @@
+---
+title: "ggforma 项目"
+description: "用于制作统计图、排版数学公式、翻译图表标签和组合 R 图形的工具包。"
+lang: zh-CN
+site-section: projects
+active-projects: true
+chinese: true
+home-path: "/zh/"
+projects-path: "/zh/projects/"
+notes-path: "/zh/notes/"
+about-path: "/zh/about/"
+canonical-path: "/zh/projects/ggforma.html"
+english-path: "/projects/ggforma.html"
+chinese-path: "/zh/projects/ggforma.html"
+translation-path: "/projects/ggforma.html"
+---
+
+```{=html}
+<header class="case-header">
+  <div>
+    <p class="breadcrumb"><a href="/zh/projects/">全部项目</a></p>
+    <p class="eyebrow">统计可视化</p>
+    <h1>ggforma</h1>
+    <p class="lead">制作统计图，为图表添加多语言标签，并将不同 R 绘图系统的图形组合在一张图上。</p>
+    <div class="button-row"><a class="button" href="https://shanlong-who.github.io/ggforma/zh/index.html">访问 ggforma 中文网站</a><a class="text-link" href="https://shanlong-who.github.io/ggforma/zh/gallery/index.html">浏览图例</a></div>
+  </div>
+  <a class="project-art" href="https://shanlong-who.github.io/ggforma/zh/index.html" aria-label="ggforma 中文网站"><img src="/assets/ggforma-logo.png" alt="ggforma 标志" width="384" height="384"></a>
+</header>
+<div class="case-layout">
+  <article class="prose">
+    <h2>工具提供什么</h2>
+    <ul>
+      <li><strong>统计图。</strong> 在 ggplot2 中制作适合发表的雷达图、饼图、环形图和马赛克图。马赛克图用矩形面积表示计数，帮助读者看出分类变量之间的关系。</li>
+      <li><strong>富文本与公式。</strong> 在标题、标签、图注和注释中混排带格式的文字与数学表达式。</li>
+      <li><strong>多语言标签。</strong> 用内置词典翻译常见图表用语，支持英语、中文、法语、日语和韩语等语言。也可以为项目中的专用术语提供自己的译文。</li>
+      <li><strong>图形组合。</strong> 对齐并组合 base R、lattice 和 ggplot2 绘制的图形。</li>
+    </ul>
+    <h2>从这里开始</h2>
+    <p>在<a href="https://shanlong-who.github.io/ggforma/zh/gallery/index.html">图例</a>中查看示例和 R 代码，也可以按<a href="https://shanlong-who.github.io/ggforma/zh/technical.html#installation">安装说明</a>开始使用。</p>
+  </article>
+  <aside class="case-meta" aria-label="项目信息"><dl><dt>使用方式</dt><dd>R 工具包</dd><dt>我的角色</dt><dd>作者与维护者</dd><dt>许可</dt><dd>MIT，详见项目许可文件</dd><dt>源代码</dt><dd><a href="https://github.com/shanlong-who/ggforma">ggforma · GitHub</a></dd></dl></aside>
+</div>
+<a class="back-link" href="/zh/projects/">返回全部项目</a>
+<section class="contact-band"><div><h2>有关于 ggforma 的反馈？</h2><p>欢迎分享实例、问题和建议。</p></div><a href="mailto:dings@who.int">dings@who.int</a></section>
+```

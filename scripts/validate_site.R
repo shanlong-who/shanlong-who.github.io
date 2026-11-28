@@ -2,7 +2,7 @@ library(xml2)
 
 site_root <- normalizePath("docs", winslash = "/", mustWork = TRUE)
 html_files <- list.files(site_root, pattern = "\\.html$", recursive = TRUE, full.names = TRUE)
-stopifnot(length(html_files) == 17L)
+stopifnot(length(html_files) == 19L)
 errors <- character()
 check <- function(condition, message) {
   if (!isTRUE(condition)) errors <<- c(errors, message)
