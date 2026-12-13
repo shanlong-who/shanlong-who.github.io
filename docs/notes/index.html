@@ -2,20 +2,20 @@
 <html lang="en"><head><meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5ef">
-  <meta name="description" content="Practical guides to health data, mortality analysis, and data training from Shanlong Ding’s public projects.">
+  <meta name="description" content="Practical R tutorials on health indicators, mortality baselines, SPAR data, statistical graphics and classroom exercises.">
   <meta name="author" content="Shanlong Ding">
-  <title>Notes &amp; tutorials | Shanlong Ding · 丁善龙</title>
+  <title>Notes and tutorials | Shanlong Ding · 丁善龙</title>
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/site.css?v=20261213">
   <link rel="canonical" href="https://shanlong-who.github.io/notes/">
   <link rel="alternate" hreflang="en" href="https://shanlong-who.github.io/notes/">
   <link rel="alternate" hreflang="zh-CN" href="https://shanlong-who.github.io/zh/notes/">
   <link rel="alternate" hreflang="x-default" href="https://shanlong-who.github.io/notes/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Notes &amp; tutorials – Shanlong Ding">
-  <meta property="og:description" content="Practical guides to health data, mortality analysis, and data training from Shanlong Ding’s public projects.">
+  <meta property="og:title" content="Notes and tutorials – Shanlong Ding">
+  <meta property="og:description" content="Practical R tutorials on health indicators, mortality baselines, SPAR data, statistical graphics and classroom exercises.">
   <meta property="og:url" content="https://shanlong-who.github.io/notes/">
-  <meta property="og:image" content="https://shanlong-who.github.io/assets/shanlong-ding.jpg">
+    <meta property="og:image" content="https://shanlong-who.github.io/assets/shanlong-ding.jpg">
   <meta property="og:image:alt" content="Shanlong Ding">
   <meta name="twitter:card" content="summary">
 </head>
@@ -35,18 +35,59 @@
     <a class="language-switch" href="../zh/notes/" lang="zh-CN" hreflang="zh-CN" aria-label="阅读本页中文版">中文 <span aria-hidden="true">↗</span></a>
   </header>
   <main id="main" class="shell" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
-    <header class="page-intro"><p class="eyebrow">Notes &amp; tutorials</p><h1>Start with a question.</h1><p class="lead">A collection of practical guides from my public projects. Pick a question that fits your work, then follow it into the examples and documentation.</p></header>
-    <section class="guide-group"><div><h2>Health data</h2><p class="group-caption">Find the data, understand its source, then begin the analysis.</p></div><div class="guide-list"><a class="note-row" href="https://shanlong-who.github.io/DSIR/"><div><span class="note-label">DSIR</span><h3>Data tools and reference documentation</h3><p>Explore data clients, country metadata, and reusable tools for charts and tables.</p><span class="lang-badge">English guide · Project documentation</span></div><span class="arrow" aria-hidden="true">↗</span></a></div></section>
-    <section class="guide-group"><div><h2>Mortality analysis</h2><p class="group-caption">From preparing the input to interpreting the output.</p></div><div class="guide-list"><a class="note-row" href="https://shanlong-who.github.io/exmort/articles/data-preparation.html"><div><span class="note-label">exmort</span><h3>Prepare weekly or monthly mortality data</h3><p>Learn how to organise the input workbook and define the event calendar.</p><span class="lang-badge">English guide · Project documentation</span></div><span class="arrow" aria-hidden="true">↗</span></a>
-    <a class="note-row" href="https://shanlong-who.github.io/exmort/articles/models-and-interpretation.html"><div><span class="note-label">exmort</span><h3>Models and interpretation</h3><p>Understand baselines, uncertainty, excess deaths, and P-scores.</p><span class="lang-badge">English guide · Project documentation</span></div><span class="arrow" aria-hidden="true">↗</span></a></div></section>
-    <section class="guide-group"><div><h2>Learning &amp; teaching</h2><p class="group-caption">Practise data work with clear examples.</p></div><div class="guide-list"><a class="note-row" href="https://shanlong-who.github.io/cataScience/articles/data-quality-workflow.html"><div><span class="note-label">cataScience</span><h3>A data-quality workflow</h3><p>Compare cleaning choices, inspect text and joins, and explain a chart.</p><span class="lang-badge">English guide · Project documentation</span></div><span class="arrow" aria-hidden="true">↗</span></a>
-    <a class="note-row" href="https://shanlong-who.github.io/cataScience/articles/training-guide.html"><div><span class="note-label">cataScience</span><h3>Plan a data training session</h3><p>Explore session plans for data science and working with AI assistants.</p><span class="lang-badge">English guide · Project documentation</span></div><span class="arrow" aria-hidden="true">↗</span></a></div></section>
-    <aside class="small-note">These links open the existing English guides on their project websites. The Chinese edition of this page provides translated introductions to the same resources.</aside>
+    <header class="page-intro">
+    <p class="eyebrow">Notes &amp; tutorials</p>
+    <h1>Questions from practice</h1>
+    <p class="lead">Choose a question to open a worked example. I also write about R and health data on my blog.</p>
+    <div class="button-row"><a class="button" href="https://shanlong-who.github.io/DSIR-blog/">Read the blog <span aria-hidden="true">↗</span></a></div>
+    </header>
+    <section class="guide-group">
+    <h2>Health data</h2>
+    <div><a class="note-row" href="https://shanlong-who.github.io/DSIR/articles/function-guide.html">
+    <div><span class="note-label">DSIR</span>
+    <h3>Can I compare these countries?</h3>
+    <p>Check indicator definitions, dimensions and coverage before drawing a trend.</p><span class="lang-badge">English guide</span></div><span aria-hidden="true">↗</span></a>
+    <a class="note-row" href="https://github.com/shanlong-who/dsir-health-data-skills/blob/main/README.md">
+    <div><span class="note-label">DSIR Global Health Data</span>
+    <h3>Where did this number come from?</h3>
+    <p>Follow a malaria estimate back to a country file and its denominator.</p><span class="lang-badge">English guide</span></div><span aria-hidden="true">↗</span></a></div>
+    </section>
+    <section class="guide-group">
+    <h2>Mortality and reporting</h2>
+    <div><a class="note-row" href="https://shanlong-who.github.io/exmort/articles/data-preparation.html">
+    <div><span class="note-label">exmort</span>
+    <h3>How should I prepare a mortality series?</h3>
+    <p>Organise weekly or monthly counts and define an event calendar.</p><span class="lang-badge">English guide</span></div><span aria-hidden="true">↗</span></a>
+    <a class="note-row" href="https://shanlong-who.github.io/exmort/articles/models-and-interpretation.html">
+    <div><span class="note-label">exmort</span>
+    <h3>How does the baseline affect excess deaths?</h3>
+    <p>Compare models and interpret uncertainty and P-scores.</p><span class="lang-badge">English guide</span></div><span aria-hidden="true">↗</span></a>
+    <a class="note-row" href="https://github.com/shanlong-who/spar-insights/blob/main/README.md">
+    <div><span class="note-label">SPAR Insights</span>
+    <h3>Did the reporting group change?</h3>
+    <p>Check reporting coverage before comparing annual scores.</p><span class="lang-badge">English guide</span></div><span aria-hidden="true">↗</span></a></div>
+    </section>
+    <section class="guide-group">
+    <h2>Teaching and graphics</h2>
+    <div><a class="note-row" href="https://shanlong-who.github.io/cataScience/articles/data-quality-workflow.html">
+    <div><span class="note-label">cataScience</span>
+    <h3>Did I match every record once?</h3>
+    <p>Practise checking keys, cleaning measurements and explaining a chart.</p><span class="lang-badge">English guide</span></div><span aria-hidden="true">↗</span></a>
+    <a class="note-row" href="https://shanlong-who.github.io/ggforma/articles/composition.html">
+    <div><span class="note-label">ggforma</span>
+    <h3>How do I align plots made in different systems?</h3>
+    <p>Combine Base R, Lattice and ggplot2 panels in one figure.</p><span class="lang-badge">English guide</span></div><span aria-hidden="true">↗</span></a></div>
+    </section>
+    <section class="contact-band" aria-label="Contact">
+    <div>
+    <h2>Let’s talk about data.</h2>
+    <p>Get in touch about health data analysis, R tools, or data training.</p></div><a href="mailto:dings@who.int">dings@who.int <span aria-hidden="true">↗</span></a>
+    </section>
     
   </main>
   <footer class="site-footer shell">
     <div class="footer-signature"><strong>Shanlong Ding</strong><span>Public health · Data science · Open-source tools</span></div>
-    <div class="footer-links"><a href="mailto:dings@who.int">Email</a><a href="https://github.com/shanlong-who">GitHub <span aria-hidden="true">↗</span></a><a href="../zh/notes/" lang="zh-CN">中文</a></div>
+    <div class="footer-links"><a href="mailto:dings@who.int">Email</a><a href="https://github.com/shanlong-who">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/shanlong-ding-158535186/">LinkedIn ↗</a><a href="https://orcid.org/0000-0001-9048-6670">ORCID ↗</a><a href="../zh/notes/" lang="zh-CN">中文</a></div>
     <p class="copyright">© 2026 Shanlong Ding · Personal website</p>
   </footer>
 

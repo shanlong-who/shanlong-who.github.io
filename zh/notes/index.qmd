@@ -1,6 +1,6 @@
 ---
 title: "文章与教程"
-description: "围绕健康数据、死亡率分析与数据教学整理的公开项目指南。"
+description: "围绕健康指标、死亡率基线、SPAR 数据、统计绘图和课堂练习的实用教程。"
 lang: zh-CN
 site-section: notes
 active-notes: true
@@ -16,11 +16,52 @@ translation-path: "/notes/"
 ---
 
 ```{=html}
-<header class="page-intro"><p class="eyebrow">文章与教程</p><h1>从一个具体问题开始。</h1><p class="lead">这里汇集了公开项目中的实用指南。先选择与你当前工作相关的问题，再进入详细示例和文档。</p></header>
-<section class="guide-group"><div><h2>健康数据</h2><p class="group-caption">寻找数据，理解来源，再开始分析。</p></div><div class="guide-list"><a class="note-row" href="https://shanlong-who.github.io/DSIR/"><div><span class="note-label">DSIR</span><h3>数据工具包与参考文档</h3><p>查看数据客户端、国家元数据和可重复使用的图表工具。</p><span class="lang-badge">英文指南 · 项目文档</span></div><span class="arrow" aria-hidden="true">↗</span></a></div></section>
-<section class="guide-group"><div><h2>死亡率分析</h2><p class="group-caption">从准备数据到解释结果。</p></div><div class="guide-list"><a class="note-row" href="https://shanlong-who.github.io/exmort/articles/data-preparation.html"><div><span class="note-label">exmort</span><h3>准备每周或每月死亡数据</h3><p>了解输入工作簿与事件时间表的组织方式。</p><span class="lang-badge">英文指南 · 项目文档</span></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="note-row" href="https://shanlong-who.github.io/exmort/articles/models-and-interpretation.html"><div><span class="note-label">exmort</span><h3>模型与结果解释</h3><p>理解基线、不确定性、超额死亡和 P-score。</p><span class="lang-badge">英文指南 · 项目文档</span></div><span class="arrow" aria-hidden="true">↗</span></a></div></section>
-<section class="guide-group"><div><h2>学习与教学</h2><p class="group-caption">用清楚的示例练习数据工作。</p></div><div class="guide-list"><a class="note-row" href="https://shanlong-who.github.io/cataScience/articles/data-quality-workflow.html"><div><span class="note-label">cataScience</span><h3>数据质量工作流程</h3><p>比较清理选择，检查文本与数据合并，并解释图表。</p><span class="lang-badge">英文指南 · 项目文档</span></div><span class="arrow" aria-hidden="true">↗</span></a>
-<a class="note-row" href="https://shanlong-who.github.io/cataScience/articles/training-guide.html"><div><span class="note-label">cataScience</span><h3>规划一场数据培训</h3><p>参考数据科学与 AI 辅助工作培训的教学安排。</p><span class="lang-badge">英文指南 · 项目文档</span></div><span class="arrow" aria-hidden="true">↗</span></a></div></section>
-<aside class="small-note">本页提供中文导读，链接的项目指南目前为英文。每条指南均在相应项目网站中打开。</aside>
+<header class="page-intro">
+<p class="eyebrow">文章与教程</p>
+<h1>分析中常遇到的问题</h1>
+<p class="lead">从一个具体问题进入项目教程。我也在博客里记录使用 R 分析健康数据的经验。</p>
+<div class="button-row"><a class="button" href="https://shanlong-who.github.io/DSIR-blog/">阅读博客 <span aria-hidden="true">↗</span></a></div>
+</header>
+<section class="guide-group">
+<h2>健康数据</h2>
+<div><a class="note-row" href="https://shanlong-who.github.io/DSIR/zh/articles/function-guide.html">
+<div><span class="note-label">DSIR</span>
+<h3>这几个国家能直接比较吗？</h3>
+<p>先核对定义、分组和年份覆盖范围，再绘制趋势。</p><span class="lang-badge">中文指南</span></div><span aria-hidden="true">↗</span></a>
+<a class="note-row" href="https://github.com/shanlong-who/dsir-health-data-skills/blob/main/README.md">
+<div><span class="note-label">DSIR Global Health Data</span>
+<h3>这个数字从哪里来？</h3>
+<p>从越南疟疾发病率查回原始文件，核对分母。</p><span class="lang-badge">英文指南</span></div><span aria-hidden="true">↗</span></a></div>
+</section>
+<section class="guide-group">
+<h2>死亡率与卫生报告</h2>
+<div><a class="note-row" href="https://shanlong-who.github.io/exmort/articles/data-preparation.html">
+<div><span class="note-label">exmort</span>
+<h3>怎样准备死亡数据？</h3>
+<p>整理每周或每月的死亡人数，设置事件日历。</p><span class="lang-badge">英文指南</span></div><span aria-hidden="true">↗</span></a>
+<a class="note-row" href="https://shanlong-who.github.io/exmort/articles/models-and-interpretation.html">
+<div><span class="note-label">exmort</span>
+<h3>基线会怎样影响超额死亡估计？</h3>
+<p>比较不同模型，理解不确定性和 P 分数。</p><span class="lang-badge">英文指南</span></div><span aria-hidden="true">↗</span></a>
+<a class="note-row" href="https://github.com/shanlong-who/spar-insights/blob/main/README.md">
+<div><span class="note-label">SPAR Insights</span>
+<h3>每年提交数据的国家相同吗？</h3>
+<p>先查看各年的报告范围，再比较自评分数。</p><span class="lang-badge">英文指南</span></div><span aria-hidden="true">↗</span></a></div>
+</section>
+<section class="guide-group">
+<h2>教学与绘图</h2>
+<div><a class="note-row" href="https://shanlong-who.github.io/cataScience/zh/articles/data-quality-workflow.html">
+<div><span class="note-label">cataScience</span>
+<h3>每条记录都恰好匹配了一次吗？</h3>
+<p>练习核对连接键、清理测量值和解读图表。</p><span class="lang-badge">中文指南</span></div><span aria-hidden="true">↗</span></a>
+<a class="note-row" href="https://shanlong-who.github.io/ggforma/zh/articles/composition.html">
+<div><span class="note-label">ggforma</span>
+<h3>用不同系统绘制的图如何对齐？</h3>
+<p>把 Base R、Lattice 和 ggplot2 图形组合在一起。</p><span class="lang-badge">中文指南</span></div><span aria-hidden="true">↗</span></a></div>
+</section>
+<section class="contact-band" aria-label="联系">
+<div>
+<h2>从一个数据问题开始交流。</h2>
+<p>欢迎交流健康数据分析、R 工具和数据培训。</p></div><a href="mailto:dings@who.int">dings@who.int <span aria-hidden="true">↗</span></a>
+</section>
 ```

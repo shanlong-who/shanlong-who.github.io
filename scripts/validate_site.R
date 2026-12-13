@@ -2,7 +2,7 @@ library(xml2)
 
 site_root <- normalizePath("docs", winslash = "/", mustWork = TRUE)
 html_files <- list.files(site_root, pattern = "\\.html$", recursive = TRUE, full.names = TRUE)
-stopifnot(length(html_files) == 19L)
+stopifnot(length(html_files) == 21L)
 errors <- character()
 check <- function(condition, message) {
   if (!isTRUE(condition)) errors <<- c(errors, message)
@@ -41,6 +41,21 @@ for (html_file in html_files) {
       target <- resolve_local(sub("^https://shanlong-who.github.io", "", alternate_url), html_file)
       check(file.exists(target), paste(relative_file, "has a missing language counterpart:", alternate_url))
     }
+  }
+  if (relative_file %in% c("index.html", "zh/index.html")) {
+    actions <- xml_find_all(document, "//div[@class='project-card-actions']")
+    check(length(actions) == 6L, paste(relative_file, "must show six projects"))
+    for (action in actions) {
+      hrefs <- xml_attr(xml_find_all(action, "./a"), "href")
+      check(length(hrefs) == 2L && startsWith(hrefs[1], "https://") &&
+              grepl("projects/.+\\.html$", hrefs[2]),
+            paste(relative_file, "has invalid project actions"))
+    }
+  }
+  if (relative_file %in% c("about/index.html", "zh/about/index.html")) {
+    papers <- xml_find_all(document, "//*[@id='publications']//article")
+    check(length(papers) == 4L && all(xml_length(papers) > 0L),
+          paste(relative_file, "has incomplete publication records"))
   }
   image_nodes <- xml_find_all(document, "//img")
   image_alt <- xml_attr(image_nodes, "alt")

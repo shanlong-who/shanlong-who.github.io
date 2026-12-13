@@ -8,7 +8,7 @@
   <meta name="author" content="Shanlong Ding">
   <title>$title$ | Shanlong Ding · 丁善龙</title>
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v=20261213">
   <link rel="canonical" href="https://shanlong-who.github.io$canonical-path$">
 $if(noindex)$
   <meta name="robots" content="noindex">
@@ -21,9 +21,15 @@ $endif$
   <meta property="og:title" content="$title$ | Shanlong Ding">
   <meta property="og:description" content="$description$">
   <meta property="og:url" content="https://shanlong-who.github.io$canonical-path$">
+  $if(preview-image)$
+  <meta property="og:image" content="https://shanlong-who.github.io$preview-image$">
+  <meta property="og:image:alt" content="$title$">
+  <meta name="twitter:card" content="summary_large_image">
+$else$
   <meta property="og:image" content="https://shanlong-who.github.io/assets/shanlong-ding.jpg">
   <meta property="og:image:alt" content="Shanlong Ding">
   <meta name="twitter:card" content="summary">
+$endif$
 $for(header-includes)$
   $header-includes$
 $endfor$
@@ -52,7 +58,7 @@ $endif$
   </main>
   <footer class="site-footer shell">
     <div class="footer-signature"><strong>$if(chinese)$丁善龙$else$Shanlong Ding$endif$</strong><span>$if(chinese)$公共卫生 · 数据科学 · 开源工具$else$Public health · Data science · Open-source tools$endif$</span></div>
-    <div class="footer-links"><a href="mailto:dings@who.int">$if(chinese)$邮件联系$else$Email$endif$</a><a href="https://github.com/shanlong-who">GitHub <span aria-hidden="true">↗</span></a><a href="$translation-path$" lang="$if(chinese)$en$else$zh-CN$endif$">$if(chinese)$English$else$中文$endif$</a></div>
+    <div class="footer-links"><a href="mailto:dings@who.int">$if(chinese)$邮件联系$else$Email$endif$</a><a href="https://github.com/shanlong-who">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/shanlong-ding-158535186/">LinkedIn ↗</a><a href="https://orcid.org/0000-0001-9048-6670">ORCID ↗</a><a href="$translation-path$" lang="$if(chinese)$en$else$zh-CN$endif$">$if(chinese)$English$else$中文$endif$</a></div>
     <p class="copyright">© 2026 Shanlong Ding · $if(chinese)$个人网站$else$Personal website$endif$</p>
   </footer>
 $for(include-after)$

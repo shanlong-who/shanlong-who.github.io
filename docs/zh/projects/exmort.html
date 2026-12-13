@@ -2,22 +2,22 @@
 <html lang="zh-CN"><head><meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f5ef">
-  <meta name="description" content="探索全因与分死因死亡数据，比较基线模型，并在浏览器中使用计算器。">
+  <meta name="description" content="用不同模型估算预期死亡人数，与登记死亡人数比较，查看不确定性并导出报告。">
   <meta name="author" content="Shanlong Ding">
   <title>exmort 项目 | Shanlong Ding · 丁善龙</title>
   <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
-  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="stylesheet" href="../../assets/site.css?v=20261213">
   <link rel="canonical" href="https://shanlong-who.github.io/zh/projects/exmort.html">
   <link rel="alternate" hreflang="en" href="https://shanlong-who.github.io/projects/exmort.html">
   <link rel="alternate" hreflang="zh-CN" href="https://shanlong-who.github.io/zh/projects/exmort.html">
   <link rel="alternate" hreflang="x-default" href="https://shanlong-who.github.io/projects/exmort.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="exmort 项目 – Shanlong Ding">
-  <meta property="og:description" content="探索全因与分死因死亡数据，比较基线模型，并在浏览器中使用计算器。">
+  <meta property="og:description" content="用不同模型估算预期死亡人数，与登记死亡人数比较，查看不确定性并导出报告。">
   <meta property="og:url" content="https://shanlong-who.github.io/zh/projects/exmort.html">
-  <meta property="og:image" content="https://shanlong-who.github.io/assets/shanlong-ding.jpg">
-  <meta property="og:image:alt" content="Shanlong Ding">
-  <meta name="twitter:card" content="summary">
+    <meta property="og:image" content="https://shanlong-who.github.io/assets/work/mort-plots.png">
+  <meta property="og:image:alt" content="exmort 项目">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body data-section="projects">
   <a class="skip-link" href="#main">跳到正文</a>
@@ -35,22 +35,58 @@
     <a class="language-switch" href="../../projects/exmort.html" lang="en" hreflang="en" aria-label="Read this page in English">EN <span aria-hidden="true">↗</span></a>
   </header>
   <main id="main" class="shell" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
-    <header class="case-header"><div><p class="breadcrumb"><a href="../../zh/projects/">← 全部项目</a></p><p class="eyebrow">死亡率分析</p><h1>exmort</h1><p class="lead">探索全因与分死因死亡数据，比较基线模型，并在浏览器中使用计算器。</p><div class="button-row"><a class="button" href="https://shanlong-who.github.io/excess-mortality/">打开计算器 <span aria-hidden="true">↗</span></a><a class="text-link" href="https://shanlong-who.github.io/exmort/zh/">阅读中文文档 <span aria-hidden="true">↗</span></a></div></div><a class="project-art" href="https://shanlong-who.github.io/exmort/" aria-label="exmort"><span class="art-index" aria-hidden="true">02</span><img src="../../assets/exmort-logo.png" alt="exmort logo" width="160" height="180" loading="lazy"></a></header>
-    <div class="case-layout"><article class="prose"><h2>从什么问题出发</h2><p>实际观察到的死亡人数与统计基线相比有多少差异？模型和时间段的选择又会怎样影响结果？</p>
-    <h2>工具提供什么</h2><p>输入每周或每月死亡人数与事件时间表，应用使用指定事件之外的时期拟合基线模型，并输出预期死亡、超额死亡、P-score、不确定性、图表和可下载报告。</p>
-    <h2>近期更新</h2><p>我改进了「按死因探索死亡」模块，可按死因比较实际与预期死亡人数。计算器的独立项目网站介绍分析方法，并提供网页版入口。</p>
-    <h2>适合谁使用</h2><p>需要探索死亡时间序列、比较模型选择，并解释估计结果的分析人员。</p>
-    <h2>从这里开始</h2><p>可以在浏览器中打开计算器，也可以用 <code>install.packages("exmort")</code> 从 CRAN 安装后，在 R 中启动。</p><pre><code>library(exmort)
-    run_app()</code></pre>
-    <h2>解释分析结果</h2><p>事件时间表与基线时期都会影响结果。指定事件之外的时期可能包括事件发生后的观测值，解释估计结果前应检查数据范围与模型说明。</p>
-    <h2>我的贡献</h2><p>我是该工具包的作者与维护者。软件包注明世界卫生组织西太平洋区域办事处的版权与资助角色，完整署名与许可信息见源代码仓库。</p></article><aside class="case-meta" aria-label="项目信息"><dl><dt>使用方式</dt><dd>R Shiny 应用</dd><dt>我的角色</dt><dd>作者与维护者</dd><dt>许可与署名</dt><dd>GPL-3；软件包注明 WHO WPRO 的版权与资助角色</dd><dt>资料来源</dt><dd><a href="https://github.com/shanlong-who/exmort">exmort · GitHub</a><br>项目说明更新于 2026 年 11 月 28 日。</dd></dl></aside></div>
-    <a class="back-link" href="../../zh/projects/">← 返回全部项目</a>
-    <section class="contact-band"><div><h2>想聊聊这个项目？</h2><p>欢迎交流使用场景、方法和数据培训。</p></div><a href="mailto:dings@who.int">dings@who.int <span aria-hidden="true">↗</span></a></section>
+    <header class="case-header">
+    <div>
+    <p class="breadcrumb"><a href="../../zh/projects/">← 全部项目</a></p>
+    <p class="eyebrow">死亡率估算</p>
+    <h1>exmort</h1>
+    <p class="lead">用不同模型估算预期死亡人数，与登记死亡人数比较，查看不确定性并导出报告。</p>
+    <div class="button-row"><a class="button" href="https://shanlong-who.github.io/excess-mortality/">打开计算器 <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/shanlong-who/exmort">查看源码 <span aria-hidden="true">↗</span></a></div></div><a class="project-art" href="https://shanlong-who.github.io/excess-mortality/" aria-label="exmort"><img src="../../assets/exmort-logo.png" alt="exmort logo" width="150" height="155"></a>
+    </header>
+    <div class="case-layout">
+    <article class="prose">
+    <h2>如果没有这次事件，预计会有多少人死亡？</h2>
+    <p>在菲律宾示例中，我按死亡发生月份汇总登记死亡人数，用 2015 至 2019 年的 60 个月拟合模型，再将预测结果与 2020 至 2022 年的登记数比较。</p>
+    <figure class="result"><a href="../../assets/work/mort-plots.png" aria-label="查看原图 · 菲律宾每月登记死亡人数和预期死亡人数"><img src="../../assets/work/mort-plots.png" width="1440" height="1040" alt="菲律宾每月登记死亡人数和预期死亡人数"></a>
+    <figcaption>黑线是登记死亡人数，蓝线是负二项回归模型估算的预期死亡人数，蓝色阴影表示不确定性。</figcaption>
+    </figure>
+    <h2>为什么要比较基线</h2>
+    <p>在计算器中载入菲律宾全国数据，选择 COVID-19 预设。先核对日期，再运行历史平均和负二项回归两个模型。内置事件表将最后一年设为演示期，分析前需要重新确认。</p>
+    <p>超额死亡人数是记录值减去预期值。即使记录值不变，更换模型也会改变估计结果。仅凭这个差值无法确定死因。示例使用 v0.3.0 的事件前基线设置和滚动验证功能。</p><a class="text-link" href="https://github.com/shanlong-who/exmort#reproduce-the-philippine-example">查看菲律宾示例 <span aria-hidden="true">↗</span></a>
+    <details class="extra"><summary>模型设置及报告</summary>
+    <figure class="result"><a href="../../assets/work/mort-model.png" aria-label="查看原图 · 在拟合前核对 60 个月的基线和事件日期。"><img src="../../assets/work/mort-model.png" width="1440" height="1040" alt="在拟合前核对 60 个月的基线和事件日期。" loading="lazy"></a>
+    <figcaption>在拟合前核对 60 个月的基线和事件日期。</figcaption>
+    </figure>
+    <figure class="result"><a href="../../assets/work/mort-report.png" aria-label="查看原图 · 示例报告分别列出两个模型的估计值和区间。"><img src="../../assets/work/mort-report.png" width="1440" height="1040" alt="示例报告分别列出两个模型的估计值和区间。" loading="lazy"></a>
+    <figcaption>示例报告分别列出两个模型的估计值和区间。</figcaption>
+    </figure>
+    </details>
+    <h2>本地安装</h2>
+    <p>以下命令启动 CRAN 版本。如需复现上方示例，请按 GitHub 中的版本说明操作。</p>
+    <pre><code>install.packages("exmort")
+    library(exmort)
+    run_app()</code>
+    </pre>
+    </article>
+    <aside class="case-meta" aria-label="项目资料">
+    <dl>
+    <dt>形式</dt><dd>R Shiny 计算器</dd>
+    <dt>我的角色</dt><dd>作者与维护者</dd>
+    <dt>许可与署名</dt><dd>GPL-3 · 软件包注明了世卫组织西太平洋区域办事处的版权及资助</dd>
+    <dt>相关资源</dt><dd class="case-links"><a class="text-link" href="https://shanlong-who.github.io/exmort/zh/index.html">项目文档 <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/shanlong-who/exmort/blob/main/README.md">GitHub <span aria-hidden="true">↗</span></a><a class="text-link" href="https://cran.r-project.org/package=exmort">CRAN <span aria-hidden="true">↗</span></a></dd>
+    </dl>
+    </aside></div>
+    <div class="case-tail"><a class="text-link" href="../../zh/projects/">全部项目 <span aria-hidden="true">↗</span></a><a class="text-link" href="../../zh/projects/ggforma.html">下一个项目 · ggforma <span aria-hidden="true">↗</span></a></div>
+    <section class="contact-band" aria-label="联系">
+    <div>
+    <h2>从一个数据问题开始交流。</h2>
+    <p>欢迎交流健康数据分析、R 工具和数据培训。</p></div><a href="mailto:dings@who.int">dings@who.int <span aria-hidden="true">↗</span></a>
+    </section>
     
   </main>
   <footer class="site-footer shell">
     <div class="footer-signature"><strong>丁善龙</strong><span>公共卫生 · 数据科学 · 开源工具</span></div>
-    <div class="footer-links"><a href="mailto:dings@who.int">邮件联系</a><a href="https://github.com/shanlong-who">GitHub <span aria-hidden="true">↗</span></a><a href="../../projects/exmort.html" lang="en">English</a></div>
+    <div class="footer-links"><a href="mailto:dings@who.int">邮件联系</a><a href="https://github.com/shanlong-who">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/shanlong-ding-158535186/">LinkedIn ↗</a><a href="https://orcid.org/0000-0001-9048-6670">ORCID ↗</a><a href="../../projects/exmort.html" lang="en">English</a></div>
     <p class="copyright">© 2026 Shanlong Ding · 个人网站</p>
   </footer>
 

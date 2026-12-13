@@ -1,6 +1,6 @@
 ---
 title: "Projects"
-description: "Public projects by Shanlong Ding: DSIR, exmort, cataScience, ggforma, and SPAR Insights."
+description: "Six projects by Shanlong Ding for finding health data, estimating mortality, visualising results and teaching data science."
 lang: en
 site-section: projects
 active-projects: true
@@ -16,12 +16,57 @@ translation-path: "/zh/projects/"
 ---
 
 ```{=html}
-<header class="page-intro"><p class="eyebrow">Public projects</p><h1>From questions<br>to practical tools.</h1><p class="lead">Tools for accessing health data, analysing mortality, exploring results, and learning through practice. Each project has its own documentation and source code.</p></header>
-<div class="project-list"><article class="project-entry"><a class="project-art" href="/projects/dsir.html" aria-label="DSIR"><img src="/assets/dsir-logo.png" alt="DSIR logo" width="160" height="180" loading="lazy"></a><div><p class="kicker">R package</p><h2>DSIR</h2><p>Retrieve and clean global health data, inspect its metadata, and turn indicators into charts and maps.</p><div class="button-row"><a class="button" href="/projects/dsir.html">Explore project <span aria-hidden="true">↗</span></a><a class="text-link" href="https://shanlong-who.github.io/DSIR/">Read the guide <span aria-hidden="true">↗</span></a></div></div></article>
-<article class="project-entry"><a class="project-art" href="/projects/exmort.html" aria-label="exmort"><img src="/assets/exmort-logo.png" alt="exmort logo" width="160" height="180" loading="lazy"></a><div><p class="kicker">Mortality analysis</p><h2>exmort</h2><p>Explore all-cause and cause-specific mortality, compare baseline models, and run the calculator in your browser.</p><div class="button-row"><a class="button" href="/projects/exmort.html">Explore project <span aria-hidden="true">↗</span></a><a class="text-link" href="https://shanlong-who.github.io/excess-mortality/">Open the calculator <span aria-hidden="true">↗</span></a></div></div></article>
-<article class="project-entry"><a class="project-art" href="/projects/catascience.html" aria-label="cataScience"><img src="/assets/catascience-logo.png" alt="cataScience logo" width="160" height="180" loading="lazy"></a><div><p class="kicker">Learning & training</p><h2>cataScience</h2><p>Learn data skills in an interactive cat café, with lessons and materials refined after training in Lao PDR.</p><div class="button-row"><a class="button" href="/projects/catascience.html">Explore project <span aria-hidden="true">↗</span></a><a class="text-link" href="https://shanlong-who.github.io/cata/?lang=en">Open the classroom <span aria-hidden="true">↗</span></a></div></div></article>
-<article class="project-entry"><a class="project-art" href="/projects/ggforma.html" aria-label="ggforma"><img src="/assets/ggforma-logo.png" alt="ggforma logo" width="384" height="384" loading="lazy"></a><div><p class="kicker">Statistical visualisation</p><h2>ggforma</h2><p>Make statistical charts, add multilingual labels and equations, and combine plots across R graphics systems.</p><div class="button-row"><a class="button" href="/projects/ggforma.html">Explore project <span aria-hidden="true">↗</span></a><a class="text-link" href="https://shanlong-who.github.io/ggforma/">Visit the website <span aria-hidden="true">↗</span></a></div></div></article>
-<article class="project-entry"><a class="project-art spar-art" href="/projects/spar.html" aria-label="SPAR Insights"><strong>SPAR</strong><span>2021 — 2025</span></a><div><p class="kicker">Interactive dashboard</p><h2>SPAR Insights</h2><p>Explore public SPAR self-assessment data across years, regions, and countries.</p><div class="button-row"><a class="button" href="/projects/spar.html">Explore project <span aria-hidden="true">↗</span></a><a class="text-link" href="https://shanlong-who.github.io/spar-insights/">Open dashboard <span aria-hidden="true">↗</span></a></div></div></article></div>
-<aside class="small-note"><strong>Choose how to get started.</strong> Try the exmort calculator, the cataScience classroom, or SPAR Insights in your browser. Use DSIR and ggforma in R.</aside>
-<section class="contact-band" aria-label="Contact"><div><h2>Let’s talk about data.</h2><p>Get in touch about health data analysis, R tools, or data training.</p></div><a href="mailto:dings@who.int">dings@who.int <span aria-hidden="true">↗</span></a></section>
+<header class="page-intro">
+<p class="eyebrow">Project directory</p>
+<h1>Tools for global health</h1>
+<p class="lead">Explore a working tool or follow a case study. Each example includes its data source, a result you can check and the code or steps behind it.</p>
+</header>
+<div class="project-list">
+<article class="project-entry"><a class="project-art work-cover" href="/projects/dsir.html" aria-label="DSIR"><img src="/assets/work/mcv2.png" width="1425" height="660" alt="Second-dose measles vaccine coverage in three countries, 2022–2024" loading="lazy"></a>
+<div>
+<p class="kicker">Health indicators</p>
+<h2><a href="/projects/dsir.html">DSIR</a></h2>
+<p>Find WHO and UN indicators in R. Check which countries, years and population groups you can compare.</p>
+<div class="button-row"><a class="button" href="https://shanlong-who.github.io/DSIR/">Read the guide <span aria-hidden="true">↗</span></a><a class="text-link" href="/projects/dsir.html">Details <span aria-hidden="true">↗</span></a></div></div>
+</article>
+<article class="project-entry"><a class="project-art work-cover" href="/projects/exmort.html" aria-label="exmort"><img src="/assets/work/mort-plots.png" width="1440" height="1040" alt="Monthly registered deaths and expected deaths for the Philippines" loading="lazy"></a>
+<div>
+<p class="kicker">Mortality estimation</p>
+<h2><a href="/projects/exmort.html">exmort</a></h2>
+<p>Compare registered deaths with expected deaths under different models. Inspect uncertainty and export a report.</p>
+<div class="button-row"><a class="button" href="https://shanlong-who.github.io/excess-mortality/">Open calculator <span aria-hidden="true">↗</span></a><a class="text-link" href="/projects/exmort.html">Details <span aria-hidden="true">↗</span></a></div></div>
+</article>
+<article class="project-entry"><a class="project-art work-cover" href="/projects/ggforma.html" aria-label="ggforma"><img src="/assets/work/overview.png" width="1030" height="369" alt="A mosaic plot, a donut chart and a mathematical expression in a chart title." loading="lazy"></a>
+<div>
+<p class="kicker">Statistical graphics</p>
+<h2><a href="/projects/ggforma.html">ggforma</a></h2>
+<p>Align Base R, Lattice and ggplot2 figures. Add multilingual labels and equations without changing the data.</p>
+<div class="button-row"><a class="button" href="https://shanlong-who.github.io/ggforma/gallery/index.html">Browse gallery <span aria-hidden="true">↗</span></a><a class="text-link" href="/projects/ggforma.html">Details <span aria-hidden="true">↗</span></a></div></div>
+</article>
+<article class="project-entry"><a class="project-art work-cover" href="/projects/catascience.html" aria-label="cataScience"><img src="/assets/work/cafe-start.png" width="1380" height="890" alt="Choose a guided lesson, bring a dataset or teach a class." loading="lazy"></a>
+<div>
+<p class="kicker">Teaching with data</p>
+<h2><a href="/projects/catascience.html">cataScience</a></h2>
+<p>Join two cat café workbooks, check each match and explain why equal counts can mean different percentages.</p>
+<div class="button-row"><a class="button" href="https://shanlong-who.github.io/cata/?lang=en">Open classroom <span aria-hidden="true">↗</span></a><a class="text-link" href="/projects/catascience.html">Details <span aria-hidden="true">↗</span></a></div></div>
+</article>
+<article class="project-entry"><a class="project-art work-cover" href="/projects/global-health-data.html" aria-label="DSIR Global Health Data"><img src="/assets/work/malaria.png" width="1504" height="752" alt="Malaria incidence per 1,000 people at risk in Viet Nam, on a log scale" loading="lazy"></a>
+<div>
+<p class="kicker">Data sources &amp; AI</p>
+<h2><a href="/projects/global-health-data.html">DSIR Global Health Data</a></h2>
+<p>Trace a WHO or UN indicator from an AI-assisted search to a country CSV, its units and the original source.</p>
+<div class="button-row"><a class="button" href="https://shanlong-who.github.io/dsir-health-data-skills/global-health-data.html">Check coverage <span aria-hidden="true">↗</span></a><a class="text-link" href="/projects/global-health-data.html">Details <span aria-hidden="true">↗</span></a></div></div>
+</article>
+<article class="project-entry"><a class="project-art work-cover" href="/projects/spar.html" aria-label="SPAR Insights"><img src="/assets/work/spar-world.png" width="1380" height="1040" alt="Check reporting coverage before reading the 2025 map." loading="lazy"></a>
+<div>
+<p class="kicker">Health security</p>
+<h2><a href="/projects/spar.html">SPAR Insights</a></h2>
+<p>Explore 2021–2025 SPAR self-assessments by country, region and year. Export the selected scores as CSV.</p>
+<div class="button-row"><a class="button" href="https://shanlong-who.github.io/spar-insights/">Open dashboard <span aria-hidden="true">↗</span></a><a class="text-link" href="/projects/spar.html">Details <span aria-hidden="true">↗</span></a></div></div>
+</article></div>
+<section class="contact-band" aria-label="Contact">
+<div>
+<h2>Let’s talk about data.</h2>
+<p>Get in touch about health data analysis, R tools, or data training.</p></div><a href="mailto:dings@who.int">dings@who.int <span aria-hidden="true">↗</span></a>
+</section>
 ```

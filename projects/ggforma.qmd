@@ -1,6 +1,6 @@
 ---
 title: "ggforma"
-description: "An R package for statistical charts, multilingual labels, rich text, and figure composition."
+description: "Align Base R, Lattice and ggplot2 figures. Add multilingual labels and equations without changing the data."
 lang: en
 site-section: projects
 active-projects: true
@@ -13,33 +13,50 @@ canonical-path: "/projects/ggforma.html"
 english-path: "/projects/ggforma.html"
 chinese-path: "/zh/projects/ggforma.html"
 translation-path: "/zh/projects/ggforma.html"
+preview-image: "/assets/work/graphics.png"
 ---
 
 ```{=html}
 <header class="case-header">
-  <div>
-    <p class="breadcrumb"><a href="/projects/">All projects</a></p>
-    <p class="eyebrow">Statistical visualisation</p>
-    <h1>ggforma</h1>
-    <p class="lead">Make statistical charts, write labels in different languages, and bring plots from several R graphics systems into one figure.</p>
-    <div class="button-row"><a class="button" href="https://shanlong-who.github.io/ggforma/">Visit the ggforma website</a><a class="text-link" href="https://shanlong-who.github.io/ggforma/gallery/index.html">Explore the chart gallery</a></div>
-  </div>
-  <a class="project-art" href="https://shanlong-who.github.io/ggforma/" aria-label="ggforma website"><img src="/assets/ggforma-logo.png" alt="ggforma logo" width="384" height="384"></a>
+<div>
+<p class="breadcrumb"><a href="/projects/">← All projects</a></p>
+<p class="eyebrow">Statistical graphics</p>
+<h1>ggforma</h1>
+<p class="lead">Align Base R, Lattice and ggplot2 figures. Add multilingual labels and equations without changing the data.</p>
+<div class="button-row"><a class="button" href="https://shanlong-who.github.io/ggforma/gallery/index.html">Browse gallery <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/shanlong-who/ggforma">View source <span aria-hidden="true">↗</span></a></div></div><a class="project-art" href="https://shanlong-who.github.io/ggforma/gallery/index.html" aria-label="ggforma"><img src="/assets/ggforma-logo.png" alt="ggforma logo" width="150" height="155"></a>
 </header>
 <div class="case-layout">
-  <article class="prose">
-    <h2>What the package offers</h2>
-    <ul>
-      <li><strong>Statistical charts.</strong> Create publication-ready radar, pie, donut, and mosaic charts in ggplot2. Mosaic plots show the relationships between categorical variables, with tile area representing the counts.</li>
-      <li><strong>Rich text and equations.</strong> Mix formatted text and mathematical expressions in titles, labels, captions, and annotations.</li>
-      <li><strong>Multilingual labels.</strong> Translate supported chart terms using a built-in dictionary that includes English, Chinese, French, Japanese, and Korean. Supply your own translations for project-specific wording.</li>
-      <li><strong>Plot composition.</strong> Align and combine plots from base R, lattice, and ggplot2 in a single figure.</li>
-    </ul>
-    <h2>Get started</h2>
-    <p>Browse the <a href="https://shanlong-who.github.io/ggforma/gallery/index.html">gallery</a> for chart examples with R code, or follow the <a href="https://shanlong-who.github.io/ggforma/technical.html#installation">installation instructions</a> to try the package.</p>
-  </article>
-  <aside class="case-meta" aria-label="Project details"><dl><dt>Format</dt><dd>R package</dd><dt>My role</dt><dd>Author and maintainer</dd><dt>Licence</dt><dd>MIT + licence file</dd><dt>Source</dt><dd><a href="https://github.com/shanlong-who/ggforma">ggforma · GitHub</a></dd></dl></aside>
-</div>
-<a class="back-link" href="/projects/">Back to all projects</a>
-<section class="contact-band"><div><h2>Have feedback on ggforma?</h2><p>I welcome examples, questions, and suggestions.</p></div><a href="mailto:dings@who.int">dings@who.int</a></section>
+<article class="prose">
+<h2>Can three graphics systems share a row?</h2>
+<p>I plotted the same 32 cars three times. Each graphics system uses different margins and places its labels differently. Aligning the plotting regions makes the relationship between vehicle weight and fuel economy easier to compare.</p>
+<figure class="result"><a href="/assets/work/graphics.png" aria-label="Open full image · Three aligned plots of fuel economy against vehicle weight"><img src="/assets/work/graphics.png" width="1725" height="547" alt="Three aligned plots of fuel economy against vehicle weight"></a>
+<figcaption>Base R, Lattice and ggplot2, from left to right. All panels use the same observations from mtcars.</figcaption>
+</figure>
+<h2>Build a figure</h2>
+<p>Pass a Base R formula directly to ggplus() for panel alignment. For a patchwork layout, wrap the plot with as_forma(). Base R capture uses the optional gridGraphics package. The example uses R 4.3 or later.</p>
+<p>I also use ggforma for mosaic, radar and donut charts. For multilingual reports, a dictionary maps category codes to labels. Check the fonts on the device that will produce the final file.</p><a class="text-link" href="https://github.com/shanlong-who/ggforma#one-dataset-three-graphics-systems">See the composition code <span aria-hidden="true">↗</span></a>
+<details class="extra"><summary>More chart examples</summary>
+<figure class="result"><a href="/assets/work/overview.png" aria-label="Open full image · A mosaic plot, a donut chart and a mathematical expression in a chart title."><img src="/assets/work/overview.png" width="1030" height="369" alt="A mosaic plot, a donut chart and a mathematical expression in a chart title." loading="lazy"></a>
+<figcaption>A mosaic plot, a donut chart and a mathematical expression in a chart title.</figcaption>
+</figure>
+</details>
+<h2>Local installation</h2>
+<pre><code>install.packages(c("remotes", "gridGraphics"))
+remotes::install_github("shanlong-who/ggforma@v0.2.2")</code>
+</pre>
+</article>
+<aside class="case-meta" aria-label="Project details">
+<dl>
+<dt>Format</dt><dd>R package</dd>
+<dt>My role</dt><dd>Author and maintainer</dd>
+<dt>Licence &amp; attribution</dt><dd>MIT</dd>
+<dt>Resources</dt><dd class="case-links"><a class="text-link" href="https://shanlong-who.github.io/ggforma/">Documentation <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/shanlong-who/ggforma/blob/main/README.md">GitHub <span aria-hidden="true">↗</span></a></dd>
+</dl>
+</aside></div>
+<div class="case-tail"><a class="text-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a><a class="text-link" href="/projects/catascience.html">Next · cataScience <span aria-hidden="true">↗</span></a></div>
+<section class="contact-band" aria-label="Contact">
+<div>
+<h2>Let’s talk about data.</h2>
+<p>Get in touch about health data analysis, R tools, or data training.</p></div><a href="mailto:dings@who.int">dings@who.int <span aria-hidden="true">↗</span></a>
+</section>
 ```

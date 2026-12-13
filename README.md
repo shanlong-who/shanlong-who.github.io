@@ -35,12 +35,12 @@ Commit the source and generated `docs/` directory together. GitHub Pages publish
 - `scripts/validate_site.R`: checks rendered pages, language pairs, assets, and internal links.
 - `docs/`: generated publication files; edit source files rather than these files.
 
-Each page declares matching English and Chinese URLs in its YAML metadata. Keep these fields aligned when adding a page. Tutorial cards link to existing public project documentation and label its language.
+Each page declares matching English and Chinese URLs in its YAML metadata. Keep these fields aligned when adding a page. Tutorial cards link to public project documentation and label its language. Both homepages retain a direct tool link and a separate example for each of the six projects. The publication list links to DOI and PubMed records.
 
 ## Content and attribution
 
 Profile details and contact information were supplied by Shanlong Ding. Project descriptions are based on the public project documentation.
 
-DSIR, exmort, cataScience, ggforma, and MOMO artwork is reproduced from the corresponding project repositories. Those projects retain their own licences, authorship, and copyright notices. The portrait is supplied for this personal website; no permission to reuse it is granted by this repository.
+DSIR, exmort, cataScience, ggforma, and MOMO artwork is reproduced from the corresponding project repositories. Those projects retain their own licences, authorship, and copyright notices. The files in `assets/work/` reproduce original project figures and local example screenshots from the DSIR, exmort, ggforma, cataScience, dsir-health-data-skills and spar-insights repositories. The 2026 examples use public or bundled teaching data. The portrait is supplied for this personal website; no permission to reuse it is granted by this repository.
 
 This site uses no analytics, cookie banner, login, or browser storage.
