@@ -41,25 +41,28 @@
     <p class="eyebrow">Data sources &amp; AI</p>
     <h1>DSIR Global Health Data</h1>
     <p class="lead">Trace a WHO or UN indicator from an AI-assisted search to a country CSV, its units and the original source.</p>
-    <div class="button-row"><a class="button" href="https://shanlong-who.github.io/dsir-health-data-skills/global-health-data.html">Check coverage <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/shanlong-who/dsir-health-data-skills">View source <span aria-hidden="true">↗</span></a></div></div><a class="project-art spar-art" href="https://shanlong-who.github.io/dsir-health-data-skills/global-health-data.html" aria-label="DSIR Global Health Data"><strong>DSIR</strong><span>WHO · UN</span></a>
+    <div class="button-row"><a class="button" href="https://chatgpt.com/plugins/plugins_6b0bb06d452c819187bf98e776560a22">Open in ChatGPT <span aria-hidden="true">↗</span></a><a class="text-link" href="https://shanlong-who.github.io/dsir-health-data-skills/global-health-data.html">Read the guide <span aria-hidden="true">↗</span></a></div></div><a class="project-art spar-art" href="https://shanlong-who.github.io/dsir-health-data-skills/global-health-data.html" aria-label="DSIR Global Health Data"><strong>DSIR</strong><span>WHO · UN</span></a>
     </header>
     <div class="case-layout">
     <article class="prose">
-    <h2>What does the denominator mean?</h2>
+    <h2>How to use version 0.15.0</h2>
+    <p>DSIR Global Health Data is published on ChatGPT. Six of the 20 catalog entries include observations, with 41,083 records in total. The other 14 provide original source links and R examples using DSIR.</p>
+    <p>For Microsoft 365 Copilot or Claude, <a href="https://shanlong-who.github.io/dsir-health-data-skills/global-health-data.html#downloads">download the corresponding ZIP from the project website</a>. For Gemini, GLM or DeepSeek, <a href="https://shanlong-who.github.io/dsir-health-data-skills/global-health-data.html#chat-files">download the labelled example</a> and attach the TXT file to a new chat.</p>
+    <h2>What does the denominator mean in this archived example?</h2>
+    <p>The chart uses the 29 November 2026 archive. Version 0.15.0 provides the source and R code for malaria incidence without bundling its observations. An empty query, a failed request and a measured zero have different meanings.</p>
     <p>For SDG indicator 3.3.3, the UN series gives a malaria incidence of 0.00321 cases per 1,000 people at risk in Viet Nam in 2024. The population at risk can differ from the total population.</p>
     <figure class="result"><a href="../assets/work/malaria.png" aria-label="Open full image · Malaria incidence per 1,000 people at risk in Viet Nam, on a log scale"><img src="../assets/work/malaria.png" width="1504" height="752" alt="Malaria incidence per 1,000 people at risk in Viet Nam, on a log scale"></a>
     <figcaption>The fixed snapshot contains 25 annual estimates for Viet Nam, from 2000 to 2024. The vertical axis uses a logarithmic scale.</figcaption>
     </figure>
-    <h2>Verify one observation</h2>
+    <h2>Verify an archived observation</h2>
     <p>Open the catalog, find sdg_malaria, then follow the manifest to VNM.csv. Check the series code SH_STA_MALR, year 2024 and audit_unit alongside the estimate. You can do this in a browser without installing an AI tool.</p>
     <p class="sources"><a class="text-link" href="https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/catalog.json">Catalog <span aria-hidden="true">↗</span></a><a class="text-link" href="https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/sdg_malaria/manifest.json">Manifest <span aria-hidden="true">↗</span></a><a class="text-link" href="https://raw.githubusercontent.com/shanlong-who/dsir-health-data-skills/d13110b597a6343614c61da83573e38ba1e60da9/snapshots/phase12/sdg_malaria/areas/VNM.csv">VNM.csv <span aria-hidden="true">↗</span></a></p>
-    <p>I used DSIR to build the 29 November 2026 snapshot of 20 datasets. The plugin is a submission candidate. You can use the files directly. A catalog entry alone cannot confirm that a country has observations. An empty query, a failed request and a measured zero have different meanings.</p><a class="text-link" href="https://github.com/shanlong-who/dsir-health-data-skills#what-was-malaria-incidence-in-viet-nam-in-2024">Check the source files <span aria-hidden="true">↗</span></a>
     </article>
     <aside class="case-meta" aria-label="Project details">
     <dl>
-    <dt>Format</dt><dd>Catalog and fixed data snapshot</dd>
+    <dt>Format</dt><dd>ChatGPT plugin, downloadable skills and data files</dd>
     <dt>My role</dt><dd>Developer and maintainer</dd>
-    <dt>Licence &amp; attribution</dt><dd>MIT for software · WHO and UN data retain their source terms</dd>
+    <dt>Licence &amp; attribution</dt><dd>MIT for software · each data source retains its own terms</dd>
     <dt>Resources</dt><dd class="case-links"><a class="text-link" href="https://shanlong-who.github.io/dsir-health-data-skills/terms-global-health-data.html">Data terms <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/shanlong-who/dsir-health-data-skills/blob/main/README.md">GitHub <span aria-hidden="true">↗</span></a></dd>
     </dl>
     </aside></div>
