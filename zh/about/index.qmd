@@ -28,7 +28,7 @@ translation-path: "/about/"
 <p>我在马尼拉从事死亡率、全民健康覆盖和区域卫生报告相关工作。看到图上的变化时，我常常会问，究竟是健康状况变了，还是报告方式变了？也可能两者都有。</p>
 <p>来马尼拉之前，我在日内瓦的世卫组织总部从事卫生安全和《国际卫生条例》相关工作。我的职业生涯始于中国，早期工作涉及公共卫生标准与国际合作。我在北京大学获得医学博士学位。</p>
 <h2>开发工具与教学</h2>
-<p>我在 CRAN 上维护三个 R 包，分别是 <a href="https://cran.r-project.org/package=DSIR">DSIR</a>、<a href="https://cran.r-project.org/package=exmort">exmort</a>、<a href="https://cran.r-project.org/package=cataScience">cataScience</a>。在老挝，我与研究人员和公共卫生同事一起练习用 AI 辅助分析。有些学员此前很少接触编程，也做出了可以交互的仪表板。</p>
+<p>我在 CRAN 上维护四个 R 包，分别是 <a href="https://cran.r-project.org/package=DSIR">DSIR</a>、<a href="https://cran.r-project.org/package=exmort">exmort</a>、<a href="https://cran.r-project.org/package=cataScience">cataScience</a> 和 <a href="https://CRAN.R-project.org/package=ggforma">ggforma</a>。在老挝，我与研究人员和公共卫生同事一起练习用 AI 辅助分析。有些学员此前很少接触编程，也做出了可以交互的仪表板。</p>
 <h2 id="contact">联系我</h2>
 <p>欢迎就死亡率估算、健康指标、R 语言和 AI 实践教学与我交流。</p><a href="mailto:dings@who.int">dings@who.int</a></div>
 <aside>

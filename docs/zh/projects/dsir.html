@@ -15,7 +15,7 @@
   <meta property="og:title" content="DSIR 项目 – Shanlong Ding">
   <meta property="og:description" content="用 R 获取世卫组织和联合国的指标，核对哪些国家、年份和人群可以比较。">
   <meta property="og:url" content="https://shanlong-who.github.io/zh/projects/dsir.html">
-    <meta property="og:image" content="https://shanlong-who.github.io/assets/work/mcv2.png">
+    <meta property="og:image" content="https://shanlong-who.github.io/assets/work/mcv2-wuenic.png">
   <meta property="og:image:alt" content="DSIR 项目">
   <meta name="twitter:card" content="summary_large_image">
 </head>
@@ -41,18 +41,25 @@
     <p class="eyebrow">健康指标</p>
     <h1>DSIR</h1>
     <p class="lead">用 R 获取世卫组织和联合国的指标，核对哪些国家、年份和人群可以比较。</p>
-    <div class="button-row"><a class="button" href="https://shanlong-who.github.io/DSIR/zh/index.html">查看指南 <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/shanlong-who/DSIR">查看源码 <span aria-hidden="true">↗</span></a></div></div><a class="project-art" href="https://shanlong-who.github.io/DSIR/zh/index.html" aria-label="DSIR"><img src="../../assets/dsir-logo.png" alt="DSIR logo" width="150" height="155"></a>
+    <div class="button-row"><a class="button" href="https://shanlong-who.github.io/DSIR/zh/index.html">查看指南 <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/shanlong-who/DSIR">查看源码 <span aria-hidden="true">↗</span></a><a class="text-link" href="https://shanlong-who.github.io/dsir-country-profile/zh/">国家卫生概况 <span aria-hidden="true">↗</span></a></div></div><a class="project-art" href="https://shanlong-who.github.io/DSIR/zh/index.html" aria-label="DSIR"><img src="../../assets/dsir-logo.png" alt="DSIR logo" width="150" height="155"></a>
     </header>
     <div class="case-layout">
     <article class="prose">
     <h2>这组数据覆盖了哪些年份？</h2>
-    <p>我用 DSIR 比较了老挝、菲律宾和越南的第二剂含麻疹成分疫苗（MCV2）接种率。世卫组织 xMart 返回了 2022 至 2024 年三个国家的全部九条年度记录。2024 年，三国接种率分别为 66%、71% 和 95%。</p>
-    <figure class="result"><a href="../../assets/work/mcv2.png" aria-label="查看原图 · 三个国家 2022 至 2024 年第二剂含麻疹成分疫苗接种率"><img src="../../assets/work/mcv2.png" width="1425" height="660" alt="三个国家 2022 至 2024 年第二剂含麻疹成分疫苗接种率"></a>
-    <figcaption>每个点代表一个国家在某一年的观测值。比较趋势前，先核对指标定义和分母。</figcaption>
+    <p>我先核对了各国的年度记录。2022 至 2024 年，老挝、菲律宾和越南每年都有第二剂含麻疹成分疫苗（MCV2）接种率的估计值。2024 年，老挝为 54%，菲律宾为 71%，越南为 95%。</p>
+    <figure class="result"><a href="../../assets/work/mcv2-wuenic.png" aria-label="查看原图 · 三个国家 2022 至 2024 年第二剂含麻疹成分疫苗接种率"><img src="../../assets/work/mcv2-wuenic.png" width="975" height="600" alt="三国第二剂含麻疹成分疫苗接种率（2022 至 2024 年）。2024 年老挝为 54%，菲律宾为 71%，越南为 95%。"></a>
+    <figcaption>根据 <a href="https://data.unicef.org/resources/dataset/immunization/">UNICEF 数据仓库</a>中的 WHO/UNICEF 国家免疫接种覆盖率估计（WUENIC，2025 年修订版）绘制。指标 IM_MCV2，获取于 2026 年 12 月 19 日。<a href="https://creativecommons.org/licenses/by/3.0/igo/">CC BY 3.0 IGO</a></figcaption>
     </figure>
     <h2>在 R 中试一试</h2>
-    <p>安装 DSIR 后，可以离线查询国家代码。三个国家都属于世卫组织西太平洋区域，返回值均为 WPR。下方示例使用 GitHub v0.22.0 访问在线数据、读取元数据并检查覆盖范围。</p>
-    <p>我也用它编制寿命表、计算年龄标化率，并比较不同时间保存的数据。绘制地图时，我会把地理标识和坐标单独核对。</p><a class="text-link" href="https://github.com/shanlong-who/DSIR#reproduce-the-chart-with-who-data">查看 MCV2 代码 <span aria-hidden="true">↗</span></a>
+    <p>从 CRAN 安装 DSIR 1.0.0 后，可以离线查询国家代码对应的世卫组织区域。三个国家都属于西太平洋区域，返回值均为 WPR。</p>
+    <pre><code>install.packages("DSIR")
+    library(DSIR)
+    packageVersion("DSIR")
+    iso3_to_region(c("PHL", "LAO", "VNM"))</code>
+    </pre>
+    <p>联网示例通过 xMart 查询世卫组织全球卫生观察站的数据。上图使用 UNICEF 提供的估计值，两者可能不同。比较前请核对数据来源、版本和分母。</p>
+    <a class="text-link" href="https://shanlong-who.github.io/DSIR/zh/index.html#chart-example">查看 MCV2 联网示例 <span aria-hidden="true">↗</span></a>
+    <p>我也用它编制寿命表、计算年龄标化率，并比较不同时间保存的数据。绘制地图时，我会把地理标识和坐标单独核对。</p>
     <details class="extra"><summary>寿命表和地图示例</summary>
     <figure class="result"><a href="../../assets/work/life.png" aria-label="查看原图 · 假设有十万名新生儿，寿命表曲线显示各年龄的存活人数。"><img src="../../assets/work/life.png" width="1320" height="615" alt="假设有十万名新生儿，寿命表曲线显示各年龄的存活人数。" loading="lazy"></a>
     <figcaption>假设有十万名新生儿，寿命表曲线显示各年龄的存活人数。</figcaption>
@@ -61,18 +68,16 @@
     <figcaption>地图质量检查。插图标出了超出区域范围的基里巴斯原始坐标，使用前需核实位置。</figcaption>
     </figure>
     </details>
-    <h2>本地安装</h2>
-    <pre><code>install.packages("DSIR")
-    library(DSIR)
-    iso3_to_region(c("PHL", "LAO", "VNM"))</code>
-    </pre>
+    <h2>生成国家卫生概况报告</h2>
+    <p>先在浏览器中查看四份英文报告，再下载 Quarto 模板，更换国家代码。离线示例采用 UNICEF 和世界银行世界发展指标（WDI）的数据，无需安装 DSIR。联网模式通过 DSIR 查询世卫组织全球卫生观察站的数据。</p>
+    <a class="text-link" href="https://shanlong-who.github.io/dsir-country-profile/zh/">预览报告并下载模板 <span aria-hidden="true">↗</span></a>
     </article>
     <aside class="case-meta" aria-label="项目资料">
     <dl>
     <dt>形式</dt><dd>R 软件包</dd>
     <dt>我的角色</dt><dd>作者与维护者</dd>
-    <dt>许可与署名</dt><dd>MIT</dd>
-    <dt>相关资源</dt><dd class="case-links"><a class="text-link" href="https://shanlong-who.github.io/DSIR/zh/articles/function-guide.html">项目文档 <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/shanlong-who/DSIR/blob/main/README.md">GitHub <span aria-hidden="true">↗</span></a><a class="text-link" href="https://cran.r-project.org/package=DSIR">CRAN <span aria-hidden="true">↗</span></a></dd>
+    <dt>许可与署名</dt><dd>软件采用 MIT 许可，图表数据按各自来源条款使用。</dd>
+    <dt>相关资源</dt><dd class="case-links"><a class="text-link" href="https://shanlong-who.github.io/DSIR/zh/articles/function-guide.html">项目文档 <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/shanlong-who/DSIR/blob/main/README.md">GitHub <span aria-hidden="true">↗</span></a><a class="text-link" href="https://CRAN.R-project.org/package=DSIR">CRAN <span aria-hidden="true">↗</span></a></dd>
     </dl>
     </aside></div>
     <div class="case-tail"><a class="text-link" href="../../zh/projects/">全部项目 <span aria-hidden="true">↗</span></a><a class="text-link" href="../../zh/projects/exmort.html">下一个项目 · exmort <span aria-hidden="true">↗</span></a></div>

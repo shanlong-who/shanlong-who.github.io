@@ -13,7 +13,7 @@ canonical-path: "/projects/dsir.html"
 english-path: "/projects/dsir.html"
 chinese-path: "/zh/projects/dsir.html"
 translation-path: "/zh/projects/dsir.html"
-preview-image: "/assets/work/mcv2.png"
+preview-image: "/assets/work/mcv2-wuenic.png"
 ---
 
 ```{=html}
@@ -23,18 +23,25 @@ preview-image: "/assets/work/mcv2.png"
 <p class="eyebrow">Health indicators</p>
 <h1>DSIR</h1>
 <p class="lead">Find WHO and UN indicators in R. Check which countries, years and population groups you can compare.</p>
-<div class="button-row"><a class="button" href="https://shanlong-who.github.io/DSIR/">Read the guide <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/shanlong-who/DSIR">View source <span aria-hidden="true">↗</span></a></div></div><a class="project-art" href="https://shanlong-who.github.io/DSIR/" aria-label="DSIR"><img src="/assets/dsir-logo.png" alt="DSIR logo" width="150" height="155"></a>
+<div class="button-row"><a class="button" href="https://shanlong-who.github.io/DSIR/">Read the guide <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/shanlong-who/DSIR">View source <span aria-hidden="true">↗</span></a><a class="text-link" href="https://shanlong-who.github.io/dsir-country-profile/">Country profiles <span aria-hidden="true">↗</span></a></div></div><a class="project-art" href="https://shanlong-who.github.io/DSIR/" aria-label="DSIR"><img src="/assets/dsir-logo.png" alt="DSIR logo" width="150" height="155"></a>
 </header>
 <div class="case-layout">
 <article class="prose">
 <h2>How complete is the series?</h2>
-<p>I used DSIR to compare coverage of the second dose of measles vaccine (MCV2) in Lao PDR, the Philippines and Viet Nam. The WHO xMart query returned all nine country-years for 2022–2024. In 2024, coverage was 66%, 71% and 95%, respectively.</p>
-<figure class="result"><a href="/assets/work/mcv2.png" aria-label="Open full image · Second-dose measles vaccine coverage in three countries, 2022–2024"><img src="/assets/work/mcv2.png" width="1425" height="660" alt="Second-dose measles vaccine coverage in three countries, 2022–2024"></a>
-<figcaption>Each point is a country-year observation. Check the denominator and indicator definition before comparing the lines.</figcaption>
+<p>I checked for gaps before comparing coverage of the second dose of measles vaccine (MCV2). Each country has an estimate for every year from 2022 to 2024. In 2024, coverage was 54% in Lao PDR, 71% in the Philippines and 95% in Viet Nam.</p>
+<figure class="result"><a href="/assets/work/mcv2-wuenic.png" aria-label="Open full image · Second-dose measles vaccine coverage in three countries, 2022–2024"><img src="/assets/work/mcv2-wuenic.png" width="975" height="600" alt="Second-dose measles vaccine coverage, 2022–2024. In 2024, Lao PDR 54%, Philippines 71%, Viet Nam 95%."></a>
+<figcaption>Adapted from the <a href="https://data.unicef.org/resources/dataset/immunization/">UNICEF Data Warehouse</a> using WHO/UNICEF estimates of national immunization coverage (WUENIC), 2025 revision. IM_MCV2, retrieved 19 December 2026. <a href="https://creativecommons.org/licenses/by/3.0/igo/">CC BY 3.0 IGO</a></figcaption>
 </figure>
 <h2>Try it in R</h2>
-<p>Once DSIR is installed, try an offline country-code lookup. All three codes return WPR for the Western Pacific Region. The linked example uses GitHub v0.22.0 for the online query, metadata and coverage check.</p>
-<p>I use the same package to build life tables, calculate age-standardised rates and compare snapshots. When mapping a series, I check the geographic identifiers and coordinates separately from the values.</p><a class="text-link" href="https://github.com/shanlong-who/DSIR#reproduce-the-chart-with-who-data">Run the MCV2 example <span aria-hidden="true">↗</span></a>
+<p>Install DSIR 1.0.0 from CRAN and try the offline country lookup. All three countries return WPR for the Western Pacific Region.</p>
+<pre><code>install.packages("DSIR")
+library(DSIR)
+packageVersion("DSIR")
+iso3_to_region(c("PHL", "LAO", "VNM"))</code>
+</pre>
+<p>The live example queries the WHO Global Health Observatory via xMart. Values may differ from the UNICEF estimates in the chart. Check the source, edition and denominator before comparing results.</p>
+<a class="text-link" href="https://shanlong-who.github.io/DSIR/index.html#chart-example">Try the live MCV2 example <span aria-hidden="true">↗</span></a>
+<p>I use the same package to build life tables, calculate age-standardised rates and compare snapshots. When mapping a series, I check the geographic identifiers and coordinates separately from the values.</p>
 <details class="extra"><summary>Life table and map examples</summary>
 <figure class="result"><a href="/assets/work/life.png" aria-label="Open full image · Life table for a hypothetical cohort of 100,000 births. The curve shows survivors at each age."><img src="/assets/work/life.png" width="1320" height="615" alt="Life table for a hypothetical cohort of 100,000 births. The curve shows survivors at each age." loading="lazy"></a>
 <figcaption>Life table for a hypothetical cohort of 100,000 births. The curve shows survivors at each age.</figcaption>
@@ -43,18 +50,16 @@ preview-image: "/assets/work/mcv2.png"
 <figcaption>Map quality check. The inset flags a supplied coordinate for Kiribati outside the regional view. Verify the location before use.</figcaption>
 </figure>
 </details>
-<h2>Local installation</h2>
-<pre><code>install.packages("DSIR")
-library(DSIR)
-iso3_to_region(c("PHL", "LAO", "VNM"))</code>
-</pre>
+<h2>Build a country health profile</h2>
+<p>Explore four reports in English, then download the Quarto template and change the country code. The offline examples use UNICEF data and the World Bank’s World Development Indicators (WDI). They run without DSIR. Online mode uses DSIR to query the WHO Global Health Observatory.</p>
+<a class="text-link" href="https://shanlong-who.github.io/dsir-country-profile/">Preview reports and download the template <span aria-hidden="true">↗</span></a>
 </article>
 <aside class="case-meta" aria-label="Project details">
 <dl>
 <dt>Format</dt><dd>R package</dd>
 <dt>My role</dt><dd>Author and maintainer</dd>
-<dt>Licence &amp; attribution</dt><dd>MIT</dd>
-<dt>Resources</dt><dd class="case-links"><a class="text-link" href="https://shanlong-who.github.io/DSIR/articles/function-guide.html">Documentation <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/shanlong-who/DSIR/blob/main/README.md">GitHub <span aria-hidden="true">↗</span></a><a class="text-link" href="https://cran.r-project.org/package=DSIR">CRAN <span aria-hidden="true">↗</span></a></dd>
+<dt>Licence &amp; attribution</dt><dd>MIT for software. See the source terms for the data.</dd>
+<dt>Resources</dt><dd class="case-links"><a class="text-link" href="https://shanlong-who.github.io/DSIR/articles/function-guide.html">Documentation <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/shanlong-who/DSIR/blob/main/README.md">GitHub <span aria-hidden="true">↗</span></a><a class="text-link" href="https://CRAN.R-project.org/package=DSIR">CRAN <span aria-hidden="true">↗</span></a></dd>
 </dl>
 </aside></div>
 <div class="case-tail"><a class="text-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a><a class="text-link" href="/projects/exmort.html">Next · exmort <span aria-hidden="true">↗</span></a></div>

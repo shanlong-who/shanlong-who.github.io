@@ -42,6 +42,31 @@ for (html_file in html_files) {
       check(file.exists(target), paste(relative_file, "has a missing language counterpart:", alternate_url))
     }
   }
+  page <- sub("^zh/", "", relative_file)
+  if (page %in% c("index.html", "projects/index.html", "projects/ggforma.html", "about/index.html")) {
+    links <- xml_attr(xml_find_all(document, "//main//a[@href]"), "href")
+    check("https://CRAN.R-project.org/package=ggforma" %in% links,
+          paste(relative_file, "is missing the ggforma CRAN link"))
+    if (page == "projects/ggforma.html") {
+      examples <- xml_text(xml_find_all(document, "//pre/code"))
+      check('install.packages("ggforma")' %in% examples &&
+              any(grepl("shanlong-who/ggforma@v0.3.0", examples, fixed = TRUE)) &&
+              "https://github.com/shanlong-who/ggforma/releases/tag/v0.3.0" %in% links,
+            paste(relative_file, "must distinguish CRAN and GitHub installation"))
+    }
+  }
+  if (relative_file %in% c("projects/dsir.html", "zh/projects/dsir.html")) {
+    prefix <- if (expected_language == "zh-CN") "zh/" else ""
+    base <- "https://shanlong-who.github.io/"
+    links <- xml_attr(xml_find_all(document, "//main//a[@href]"), "href")
+    targets <- c(paste0(base, "DSIR/", prefix, "index.html#chart-example"),
+                 paste0(base, "dsir-country-profile/", prefix),
+                 "https://CRAN.R-project.org/package=DSIR",
+                 "https://creativecommons.org/licenses/by/3.0/igo/")
+    check(all(targets %in% links), paste(relative_file, "is missing a DSIR resource or credit"))
+    check(!any(grepl("#reproduce-the-chart-with-who-data", links, fixed = TRUE)),
+          paste(relative_file, "uses the retired DSIR anchor"))
+  }
   if (relative_file %in% c("index.html", "zh/index.html")) {
     actions <- xml_find_all(document, "//div[@class='project-card-actions']")
     check(length(actions) == 6L, paste(relative_file, "must show six projects"))
@@ -83,9 +108,19 @@ for (html_file in html_files) {
 check(length(unique(titles)) == length(titles), "Page titles are not unique across languages")
 check(file.exists(file.path(site_root, ".nojekyll")), "Missing .nojekyll")
 check(file.exists(file.path(site_root, "sitemap.xml")), "Missing sitemap")
-check(file.exists(file.path(site_root, "robots.txt")), "Missing robots.txt")
+robots_file <- file.path(site_root, "robots.txt")
+check(file.exists(robots_file), "Missing robots.txt")
+if (file.exists(robots_file)) {
+  robots <- trimws(readLines(robots_file, encoding = "UTF-8"))
+  entries <- grep("^sitemap:", robots, ignore.case = TRUE, value = TRUE)
+  sitemaps <- trimws(sub("^[^:]+:", "", entries))
+  expected <- paste0("https://shanlong-who.github.io/",
+                     c("", "DSIR/", "dsir-country-profile/", "ggforma/"), "sitemap.xml")
+  check(length(sitemaps) == length(expected) && setequal(sitemaps, expected),
+        "robots.txt must list each of the four site maps exactly once")
+}
 check(identical(unname(tools::md5sum("assets/shanlong-ding.jpg")),
                 unname(tools::md5sum(file.path(site_root, "assets/shanlong-ding.jpg")))),
       "Published portrait differs from the supplied site asset")
 if (length(errors)) stop(paste(unique(errors), collapse = "\n"), call. = FALSE)
-cat(sprintf("PASS: %d rendered pages; language pairs, titles, navigation, contact links, assets, and internal links verified.\n", length(html_files)))
+cat(sprintf("PASS: %d rendered pages; language pairs, titles, navigation, contact links, assets, internal links and four sitemap entries verified.\n", length(html_files)))

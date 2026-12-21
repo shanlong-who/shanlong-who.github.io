@@ -55,7 +55,7 @@ translation-path: "/notes/"
 <h3>每条记录都恰好匹配了一次吗？</h3>
 <p>练习核对连接键、清理测量值和解读图表。</p><span class="lang-badge">中文指南</span></div><span aria-hidden="true">↗</span></a>
 <a class="note-row" href="https://shanlong-who.github.io/ggforma/zh/articles/composition.html">
-<div><span class="note-label">ggforma</span>
+<div><span class="note-label">ggforma · GitHub v0.3.0</span>
 <h3>用不同系统绘制的图如何对齐？</h3>
 <p>把 Base R、Lattice 和 ggplot2 图形组合在一起。</p><span class="lang-badge">中文指南</span></div><span aria-hidden="true">↗</span></a></div>
 </section>

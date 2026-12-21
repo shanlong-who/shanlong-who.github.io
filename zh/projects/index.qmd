@@ -22,7 +22,7 @@ translation-path: "/projects/"
 <p class="lead">可以直接打开工具，也可以先读案例。每个项目都附有数据来源、可复核的结果，以及复现所需的代码或操作步骤。</p>
 </header>
 <div class="project-list">
-<article class="project-entry"><a class="project-art work-cover" href="/zh/projects/dsir.html" aria-label="DSIR"><img src="/assets/work/mcv2.png" width="1425" height="660" alt="三个国家 2022 至 2024 年第二剂含麻疹成分疫苗接种率" loading="lazy"></a>
+<article class="project-entry"><a class="project-art work-cover" href="/zh/projects/dsir.html" aria-label="DSIR"><img src="/assets/work/mcv2-wuenic.png" width="975" height="600" alt="三国第二剂含麻疹成分疫苗接种率（2022 至 2024 年）。2024 年老挝为 54%，菲律宾为 71%，越南为 95%。" loading="lazy"></a>
 <div>
 <p class="kicker">健康指标</p>
 <h2><a href="/zh/projects/dsir.html">DSIR</a></h2>
@@ -38,9 +38,9 @@ translation-path: "/projects/"
 </article>
 <article class="project-entry"><a class="project-art work-cover" href="/zh/projects/ggforma.html" aria-label="ggforma"><img src="/assets/work/overview.png" width="1030" height="369" alt="马赛克图、环形图和带数学表达式的图表标题。" loading="lazy"></a>
 <div>
-<p class="kicker">统计图形</p>
+<p class="kicker">统计图形 · <a href="https://CRAN.R-project.org/package=ggforma" aria-label="ggforma · CRAN">CRAN</a></p>
 <h2><a href="/zh/projects/ggforma.html">ggforma</a></h2>
-<p>把 Base R、Lattice 和 ggplot2 图形排在一起，为同一份数据添加多语言标签和公式。</p>
+<p>绘制马赛克图和环形图，给 ggplot2 图表加上多语言标签和数学公式。</p>
 <div class="button-row"><a class="button" href="https://shanlong-who.github.io/ggforma/zh/gallery/index.html">浏览图廊 <span aria-hidden="true">↗</span></a><a class="text-link" href="/zh/projects/ggforma.html">项目详情 <span aria-hidden="true">↗</span></a></div></div>
 </article>
 <article class="project-entry"><a class="project-art work-cover" href="/zh/projects/catascience.html" aria-label="cataScience"><img src="/assets/work/cafe-start.png" width="1380" height="890" alt="选择引导课程、使用自己的数据或进入教学模式。" loading="lazy"></a>

@@ -28,7 +28,7 @@ translation-path: "/zh/about/"
 <p>I work in Manila on mortality, universal health coverage and regional health reporting. A question I often return to is whether a change in a chart reflects a change in health, a change in reporting, or both.</p>
 <p>Before moving to Manila, I worked on health security and the International Health Regulations at WHO headquarters in Geneva. I began my career in China, working on public health standards and international cooperation. I hold a doctorate in medical sciences from Peking University.</p>
 <h2>Building and teaching</h2>
-<p>I maintain <a href="https://cran.r-project.org/package=DSIR">DSIR</a>, <a href="https://cran.r-project.org/package=exmort">exmort</a> and <a href="https://cran.r-project.org/package=cataScience">cataScience</a> on CRAN. In Lao PDR, I worked with researchers and public health colleagues on AI-assisted analysis. Participants built interactive dashboards, some with little prior programming experience.</p>
+<p>I maintain <a href="https://cran.r-project.org/package=DSIR">DSIR</a>, <a href="https://cran.r-project.org/package=exmort">exmort</a>, <a href="https://cran.r-project.org/package=cataScience">cataScience</a> and <a href="https://CRAN.R-project.org/package=ggforma">ggforma</a> on CRAN. In Lao PDR, I worked with researchers and public health colleagues on AI-assisted analysis. Participants built interactive dashboards, some with little prior programming experience.</p>
 <h2 id="contact">Get in touch</h2>
 <p>I welcome questions about mortality methods, health indicators and practical training in R and AI.</p><a href="mailto:dings@who.int">dings@who.int</a></div>
 <aside>
