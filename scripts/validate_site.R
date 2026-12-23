@@ -2,6 +2,23 @@ library(xml2)
 
 site_root <- normalizePath("docs", winslash = "/", mustWork = TRUE)
 html_files <- list.files(site_root, pattern = "\\.html$", recursive = TRUE, full.names = TRUE)
+# Validate the static DSIR redirects separately from the bilingual personal pages.
+routes <- c(kit = "", atlas = "atlas.html", teach = "#class", ai = "assistant/guide.html")
+redirects <- character()
+for (route in names(routes)) for (lang in c("en","zh","fr")) {
+  prefix <- if (lang=="en") "" else paste0(lang,"/")
+  path <- paste0(route, "/", prefix, "index.html")
+  source <- file.path(path)
+  deployed <- file.path(site_root, path)
+  target <- paste0("https://shanlong-who.github.io/dsir-country-profile/field-kit/", prefix, routes[[route]])
+  stopifnot(file.exists(source), file.exists(deployed),
+            identical(readLines(source, encoding="UTF-8"), readLines(deployed, encoding="UTF-8")))
+  d <- read_html(deployed, encoding="UTF-8")
+  stopifnot(identical(xml_attr(xml_find_all(d, "//meta[@http-equiv='refresh']"),"content"),paste0("0; url=",target)),
+            identical(xml_attr(xml_find_all(d, "//a"), "href"),target))
+  redirects <- c(redirects,deployed)
+}
+html_files <- setdiff(html_files, redirects)
 stopifnot(length(html_files) == 21L)
 errors <- character()
 check <- function(condition, message) {
