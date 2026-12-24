@@ -85,6 +85,16 @@ for (html_file in html_files) {
           paste(relative_file, "uses the retired DSIR anchor"))
   }
   if (relative_file %in% c("index.html", "zh/index.html")) {
+    resource.base <- paste0("https://shanlong-who.github.io/", names(routes), "/")
+    suffix <- if (language == "zh-CN") "zh/" else ""
+    resources <- xml_find_all(document, "//*[@id='dsir-resources']")
+    main.links <- xml_find_all(resources, ".//div[@class='dsir-links']/a")
+    fr.links <- xml_find_all(resources, ".//details[@lang='fr']//a")
+    check(length(resources) == 1L &&
+            length(xml_find_all(document, "//a[@href='#dsir-resources']")) == 1L &&
+            identical(xml_attr(main.links, "href"), paste0(resource.base, suffix)) &&
+            identical(xml_attr(fr.links, "href"), paste0(resource.base, "fr/")),
+          paste(relative_file, "has missing or incorrect DSIR shortcuts"))
     actions <- xml_find_all(document, "//div[@class='project-card-actions']")
     check(length(actions) == 6L, paste(relative_file, "must show six projects"))
     for (action in actions) {

@@ -21,7 +21,7 @@ translation-path: "/"
   <p class="eyebrow">丁善龙 · Shanlong Ding</p>
   <h1>分析全球卫生数据，<br><em>开发开源工具。</em></h1>
   <p class="intro">我是丁善龙，在马尼拉的世界卫生组织西太平洋区域办事处从事健康指标监测与死亡率估算。我也开发开源 R 工具，教大家如何核对数据、解读结果。</p>
-  <div class="button-row"><a class="button" href="#work">浏览项目 <span aria-hidden="true">↗</span></a><a class="text-link" href="/zh/about/#publications">代表论文 <span aria-hidden="true">↗</span></a></div>
+  <div class="button-row"><a class="button" href="#work">浏览项目 <span aria-hidden="true">↗</span></a><a class="text-link" href="/zh/about/#publications">代表论文 <span aria-hidden="true">↗</span></a><a class="text-link" href="#dsir-resources">DSIR 实用资源 <span aria-hidden="true">↓</span></a></div>
   <div class="profiles"><a class="text-link" href="https://github.com/shanlong-who">GitHub <span aria-hidden="true">↗</span></a><a class="text-link" href="https://www.linkedin.com/in/shanlong-ding-158535186/">LinkedIn <span aria-hidden="true">↗</span></a><a class="text-link" href="https://orcid.org/0000-0001-9048-6670">ORCID <span aria-hidden="true">↗</span></a></div>
 </div>
 <figure class="hero-portrait">
@@ -33,6 +33,40 @@ translation-path: "/"
 <div><a href="/zh/projects/dsir.html"><strong>健康指标 <span aria-hidden="true">↗</span></strong><span>检索指标，核对数据覆盖范围</span></a></div>
 <div><a href="/zh/projects/exmort.html"><strong>死亡率估算 <span aria-hidden="true">↗</span></strong><span>用菲律宾数据比较两种基线</span></a></div>
 <div><a href="/zh/projects/catascience.html"><strong>R 与 AI 教学 <span aria-hidden="true">↗</span></strong><span>在猫咖课堂体验一节数据课</span></a></div>
+</section>
+<section class="dsir-resources" id="dsir-resources" aria-labelledby="dsir-heading">
+<h2 id="dsir-heading">DSIR 实用资源</h2>
+<div class="dsir-links">
+<a href="https://shanlong-who.github.io/kit/zh/">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V4h8v3M2 12h20M12 11v3"/></svg>
+<strong>实用工具包 <span aria-hidden="true">↗</span></strong>
+<small>浏览分析示例，下载离线工具包。</small>
+</a>
+<a href="https://shanlong-who.github.io/atlas/zh/">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+<strong>194 国卫生指标手册 <span aria-hidden="true">↗</span></strong>
+<small>选择国家，查看卫生指标的历年变化。</small>
+</a>
+<a href="https://shanlong-who.github.io/teach/zh/">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>
+<strong>教学资料 <span aria-hidden="true">↗</span></strong>
+<small>下载课件、练习册和授课指南。</small>
+</a>
+<a href="https://shanlong-who.github.io/ai/zh/">
+<svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H9l-6 4v-6a3 3 0 0 1-1-2V6a3 3 0 0 1 3-3Z"/><path d="m8 10 3 3 5-5"/></svg>
+<strong>AI 使用指南 <span aria-hidden="true">↗</span></strong>
+<small>学习提问，用原始数据核对 AI 回答。</small>
+</a>
+</div>
+<details class="dsir-french" lang="fr">
+<summary>Ressources en français</summary>
+<div>
+<a href="https://shanlong-who.github.io/kit/fr/" hreflang="fr">Guide pratique <span aria-hidden="true">↗</span></a>
+<a href="https://shanlong-who.github.io/atlas/fr/" hreflang="fr">Atlas de 194 pays <span aria-hidden="true">↗</span></a>
+<a href="https://shanlong-who.github.io/teach/fr/" hreflang="fr">Ressources pédagogiques <span aria-hidden="true">↗</span></a>
+<a href="https://shanlong-who.github.io/ai/fr/" hreflang="fr">Guide de l’IA <span aria-hidden="true">↗</span></a>
+</div>
+</details>
 </section>
 <section class="section-space" id="work">
 <div class="section-heading">
